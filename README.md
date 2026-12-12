@@ -163,6 +163,8 @@ Dengan menggabungkan materi pembelajaran dan latihan soal dalam satu website, di
 
 **XA CLASS**
 
+Dev : Farzan Rafa Naufaldi / Zannyukaa
+
 Website: https://xaclass.my.id/
 
 Project: Modul Belajar Semester 1
