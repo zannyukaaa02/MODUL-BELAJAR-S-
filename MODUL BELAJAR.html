@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modul Belajar Semester 1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fc;color:#1e293b;font:16px/1.65 Arial,sans-serif}header{padding:48px 18px;text-align:center;color:white;background:linear-gradient(120deg,#172554,#2563eb,#db2777)}header h1{font-size:clamp(2rem,5vw,3.2rem);margin:12px 0}main{max-width:1000px;margin:auto;padding:24px 16px 55px}.panel{background:white;border-radius:18px;padding:24px;margin:0 0 20px;box-shadow:0 8px 25px #17255410}.muted{color:#64748b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.subject{background:#f8fbff;border:1px solid #cfe0ff;border-radius:15px;padding:22px;text-align:left;cursor:pointer;color:#172554}.subject:hover{border-color:#2563eb;transform:translateY(-2px)}.subject b{font-size:1.3rem}.hidden{display:none!important}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:10px;padding:10px 16px;background:#2563eb;color:white;font-weight:bold;cursor:pointer}.back,.reset{background:#e8efff;color:#1d4ed8}.chapter{padding:18px;border:1px solid #e2e8f0;border-radius:14px;margin:14px 0}.chapter h3{color:#1d4ed8;margin-top:0}.chapter h4{margin-bottom:4px}.note{background:#eff6ff;border-left:4px solid #3b82f6;padding:12px;border-radius:8px}.arabic{direction:rtl;text-align:right;font-size:1.35rem;background:#faf5ff;padding:12px;border-radius:10px}.question{border:1px solid #e2e8f0;border-radius:13px;padding:16px;margin:13px 0}.question h3{font-size:1rem}.option{display:block;border:1px solid #dbe3ef;border-radius:9px;padding:9px 11px;margin:7px 0;cursor:pointer}.option:hover{background:#f5f9ff}.option input{margin-right:8px;accent-color:#2563eb}.correct{background:#effdf3;border-color:#86efac}.wrong{background:#fff1f2;border-color:#fda4af}.explain{font-size:.9rem;color:#475569;margin-top:10px}.bar{height:9px;background:#e2e8f0;border-radius:10px;margin:14px 0;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#2563eb,#db2777);width:0}.result{background:#eff6ff;padding:16px;border-radius:12px;margin-top:15px}.result strong{font-size:1.4rem;color:#1d4ed8}footer{text-align:center;color:#94a3b8;padding:20px}
+</style></head><body>
+<header><div>BAHAN BELAJAR • KELAS X</div><h1>Modul Belajar Semester 1</h1><div>Pahami materi, lalu uji pemahamanmu melalui kuis interaktif.</div>
+	<h2 align="center"> DI BUAT OLEH XA CLASS </h2>
+		<h2 align="center"><a href="https://xaclass.my.id"> ----> WEBSITE </a> </h2>
+</header>
+<main>
+
+<section id="home" class="panel"><h2>Pilih Mata Pelajaran</h2><p class="muted">Pilih modul untuk membaca pengertian setiap bab dan mengerjakan kuis.</p><div class="grid">
+
+<button class="subject" onclick="openMod('indo')">📘<br><b>Bahasa Indonesia</b><br><span class="muted">LHO, monolog, hikayat, majas, anekdot</span></button>
+<button class="subject" onclick="openMod('pai')">🌙<br><b>Pendidikan Agama Islam</b><br><span class="muted">Kompetisi kebaikan, etos kerja, syu'abul iman</span></button>
+<button class="subject" onclick="openMod('info')">💻<br><b>Informatika</b><br><span class="muted">Software, hardware, sistem bilangan, manajemen file, ASCII, Word, Excel, dan shortcut</span></button>
+<button class="subject" onclick="openMod('mtk')">📐<br><b>Matematika</b><br><span class="muted">Eksponen, SPLDV, SPLTV, SPtL, barisan, deret</span></button>
+
+<button class="subject" onclick="openMod('eng')">🇬🇧<br><b>Bahasa Inggris</b><br><span class="muted">Self-introduction, texts, grammar, pronouns, prepositions, daily routine</span></button>
+<button class="subject" onclick="openMod('ipas')">🌍<br><b>IPAS</b><br><span class="muted">Makhluk hidup, materi, energi, Bumi dan antariksa</span></button>
+</div></section>
+<section id="indo" class="hidden"><div class="top"><button class="btn back" onclick="home()">← Kembali</button><b>MODUL BAHASA INDONESIA</b></div><div class="panel"><h2>Materi Bahasa Indonesia</h2><p class="muted">Pelajari pengertian, ciri, struktur, dan contoh berikut.</p>
+<article class="chapter"><h3>1. Teks Laporan Hasil Observasi (LHO)</h3><p><b>Pengertian:</b> teks yang menyampaikan informasi tentang objek berdasarkan hasil pengamatan secara sistematis dan faktual.</p><b>Ciri-ciri:</b><ul><li>Objektif, faktual, dan informatif.</li><li>Membahas objek secara umum, bukan pendapat pribadi.</li><li>Menggunakan bahasa baku.</li></ul><b>Struktur:</b><ol><li>Pernyataan umum: pengenalan atau klasifikasi objek.</li><li>Deskripsi bagian: rincian ciri dan keadaan objek.</li><li>Deskripsi manfaat: fungsi atau manfaat objek.</li></ol><div class="note">LHO harus berdasarkan fakta yang dapat diamati, bukan dugaan.</div></article>
+<article class="chapter"><h3>2. Monolog</h3><p><b>Pengertian:</b> penyampaian pikiran, cerita, atau pendapat oleh satu orang pembicara.</p><b>Unsur penampilan:</b><ul><li>Artikulasi: kejelasan pengucapan kata.</li><li>Intonasi: naik-turun nada suara.</li><li>Ekspresi: raut wajah yang mendukung isi.</li><li>Gestur: gerakan tubuh yang sesuai.</li><li>Jeda: berhenti sejenak untuk memberi penekanan.</li></ul><p>Monolog dilakukan satu pembicara, sedangkan dialog melibatkan dua orang atau lebih.</p></article>
+<article class="chapter"><h3>3. Hikayat</h3><p><b>Pengertian:</b> prosa lama Melayu yang umumnya menceritakan raja, bangsawan, pahlawan, atau tokoh dengan kejadian luar biasa.</p><b>Ciri-ciri:</b><ul><li>Istana-sentris: banyak berlatar kerajaan.</li><li>Anonim: pengarang sering tidak diketahui.</li><li>Kemustahilan: peristiwa di luar logika sehari-hari.</li><li>Kesaktian: tokoh memiliki kemampuan luar biasa.</li><li>Arkais: menggunakan kosakata Melayu lama.</li></ul><p>Hikayat dapat mengandung nilai moral, agama, sosial, budaya, dan pendidikan.</p></article>
+<article class="chapter"><h3>4. Majas</h3><p><b>Pengertian:</b> gaya bahasa untuk membuat ungkapan lebih hidup, menarik, atau memiliki makna tertentu.</p><ul><li>Personifikasi: benda mati seolah bertindak seperti manusia. Contoh: angin berbisik.</li><li>Hiperbola: melebih-lebihkan. Contoh: kutunggu seribu tahun.</li><li>Metafora: perbandingan langsung. Contoh: dia bintang kelas.</li><li>Simile: perbandingan memakai seperti, bagai, laksana.</li><li>Ironi: sindiran dengan ungkapan berlawanan dari kenyataan.</li></ul></article>
+<article class="chapter"><h3>5. Teks Anekdot</h3><p><b>Pengertian:</b> cerita singkat yang lucu atau menggelitik dan biasanya mengandung kritik atau sindiran.</p><b>Ciri dan tujuan:</b><ul><li>Menghibur sekaligus menyampaikan kritik.</li><li>Memuat kejadian unik dan sering menggunakan dialog.</li><li>Kritik dapat ditujukan pada fenomena sosial atau kebiasaan.</li></ul><b>Struktur umum:</b><ol><li>Abstraksi: gambaran awal (opsional).</li><li>Orientasi: pengenalan situasi dan tokoh.</li><li>Krisis: muncul masalah atau kejadian lucu.</li><li>Reaksi: tanggapan atau penyelesaian.</li><li>Koda: penutup atau pesan (opsional).</li></ol></article>
+</div><div class="panel"><div class="top"><h2>Kuis Bahasa Indonesia</h2><button class="btn reset" onclick="reset('indo')">Ulangi kuis</button></div><p class="muted">50 soal pilihan ganda.</p><div id="indo-quiz"></div><div class="bar"><span id="indo-bar"></span></div><button class="btn" onclick="grade('indo')">Periksa Jawaban</button><div id="indo-result"></div></div></section>
+<section id="pai" class="hidden"><div class="top"><button class="btn back" onclick="home()">← Kembali</button><b>MODUL PENDIDIKAN AGAMA ISLAM</b></div><div class="panel"><h2>Materi Pendidikan Agama Islam</h2><p class="muted">Pelajari kandungan ayat, makna, dan penerapannya.</p>
+<article class="chapter"><h3>1. Kajian Q.S. Al-Mā'idah/5:48 dan Hadis tentang Perintah Berkompetisi dalam Kebaikan</h3><p><b>Pokok kandungan:</b> Al-Qur'an diturunkan membawa kebenaran dan membenarkan kitab-kitab sebelumnya. Setiap umat memiliki aturan dan jalan yang diberikan Allah. Perbedaan menjadi ujian agar manusia berlomba-lomba dalam kebaikan (<i>fastabiqul khairat</i>).</p><div class="arabic">فَاسْتَبِقُوا الْخَيْرَاتِ ۗ إِلَى اللّٰهِ مَرْجِعُكُمْ جَمِيْعًا</div><p>Artinya secara ringkas: “Maka berlomba-lombalah dalam kebaikan. Hanya kepada Allah kamu semua kembali.” (Q.S. Al-Mā'idah [5]:48, bagian akhir ayat).</p><p><b>Fastabiqul khairat</b> berarti bersegera dan berlomba melakukan amal baik dengan niat ikhlas dan cara yang benar, tanpa menjatuhkan orang lain.</p><b>Contoh penerapan:</b><ul><li>Rajin belajar dan membantu teman.</li><li>Menjaga kebersihan kelas tanpa menunggu disuruh.</li><li>Bersedekah, jujur, dan menghormati orang lain.</li><li>Bersaing meraih prestasi tanpa curang.</li></ul><div class="note"><b>Pesan hadis:</b> hadis sahih tentang bersegera melakukan amal saleh mengajarkan agar tidak menunda kebaikan ketika ada kesempatan.</div></article>
+<article class="chapter"><h3>2. Kajian Q.S. At-Taubah/9:105 dan Hadis tentang Urgensi Memiliki Etos Kerja</h3><p><b>Pokok kandungan:</b> Allah memerintahkan manusia bekerja dan beramal. Amal manusia akan dilihat oleh Allah, Rasul-Nya, dan orang-orang beriman. Manusia akan kembali kepada Allah untuk mempertanggungjawabkan perbuatannya.</p><div class="arabic">وَقُلِ اعْمَلُوْا فَسَيَرَى اللّٰهُ عَمَلَكُمْ وَرَسُوْلُهٗ وَالْمُؤْمِنُوْنَ</div><p>Artinya secara ringkas: “Bekerjalah kamu, maka Allah akan melihat pekerjaanmu, begitu juga Rasul-Nya dan orang-orang mukmin...” (Q.S. At-Taubah [9]:105, bagian ayat).</p><p><b>Etos kerja</b> adalah sikap positif terhadap pekerjaan atau tugas: disiplin, jujur, bertanggung jawab, tekun, sungguh-sungguh, dan menghargai waktu.</p><p>Hadis tentang usaha mengajarkan bahwa bekerja dengan usaha sendiri dan cara halal merupakan perbuatan terpuji.</p><b>Contoh penerapan:</b><ul><li>Mengerjakan tugas tepat waktu.</li><li>Belajar tekun dan tidak menyontek.</li><li>Menjaga amanah dan kualitas pekerjaan.</li><li>Tidak mudah menyerah, berdoa, dan bertawakal.</li></ul><div class="note">Etos kerja dalam Islam menggabungkan ikhtiar maksimal, kejujuran, tanggung jawab, dan tawakal.</div></article>
+<article class="chapter"><h3>3. Peran Syu'abul Iman dalam Menata Kehidupan</h3><p><b>Pengertian:</b> syu'abul iman berarti cabang-cabang iman. Iman tidak hanya diyakini dalam hati, tetapi juga diucapkan dengan lisan dan dibuktikan melalui perbuatan.</p><b>Tiga bagian utama iman:</b><ol><li>Hati: meyakini Allah, malaikat, kitab, rasul, hari akhir, serta qada dan qadar.</li><li>Lisan: mengucapkan kalimat baik, membaca Al-Qur'an, berzikir, dan berkata jujur.</li><li>Perbuatan: salat, menolong sesama, menjaga kebersihan, dan menjauhi keburukan.</li></ol><p>Hadis menyebutkan iman memiliki banyak cabang. Contohnya mengucapkan kalimat tauhid, menyingkirkan gangguan dari jalan, dan rasa malu yang mendorong seseorang menjauhi keburukan.</p><b>Peran dalam kehidupan:</b><ul><li>Membentuk pribadi jujur, amanah, disiplin, dan bertanggung jawab.</li><li>Menumbuhkan kepedulian dan sikap saling menolong.</li><li>Mendorong kebersihan lingkungan dan ketertiban.</li><li>Mengendalikan perilaku agar tidak merugikan orang lain.</li></ul><div class="note">Kesimpulan: kualitas iman tercermin dari keyakinan, ucapan, dan tindakan sehari-hari.</div></article>
+</div><div class="panel"><div class="top"><h2>Kuis PAI</h2><button class="btn reset" onclick="reset('pai')">Ulangi kuis</button></div><p class="muted">50 soal pilihan ganda.</p><div id="pai-quiz"></div><div class="bar"><span id="pai-bar"></span></div><button class="btn" onclick="grade('pai')">Periksa Jawaban</button><div id="pai-result"></div></div></section>
+
+<section id="info" class="hidden"><div class="top"><button class="btn back" onclick="home()">← Kembali</button><b>MODUL INFORMATIKA</b></div>
+<div class="panel"><h2>Materi Informatika</h2><p class="muted">Pelajari dasar komputer dari awal: software, hardware, sistem bilangan, manajemen file, ASCII, Microsoft Word, Excel, dan shortcut keyboard.</p>
+
+<article class="chapter"><h3>1. Software (Perangkat Lunak)</h3>
+<p><b>Pengertian:</b> software adalah kumpulan program atau instruksi yang memberi tahu komputer apa yang harus dilakukan. Software tidak memiliki bentuk fisik seperti perangkat keras.</p>
+<b>Jenis-jenis software:</b>
+<ul>
+<li><b>Sistem operasi:</b> mengatur kerja komputer dan menjadi penghubung pengguna dengan perangkat keras. Contoh: Windows, Linux, macOS, dan Android.</li>
+<li><b>Aplikasi:</b> membantu pengguna melakukan tugas tertentu. Contoh: LibreOffice Writer, Microsoft Word, Firefox, dan VLC.</li>
+<li><b>Utility:</b> membantu merawat, melindungi, atau mengelola sistem. Contoh: antivirus, aplikasi pencadangan, dan pengelola arsip.</li>
+<li><b>Bahasa pemrograman dan alat pengembangan:</b> digunakan untuk membuat perangkat lunak, misalnya Python, Java, dan Visual Studio Code.</li>
+</ul>
+<div class="note">Ingat: software adalah program/instruksi, sedangkan hardware adalah komponen fisik komputer.</div></article>
+
+<article class="chapter"><h3>2. Hardware (Perangkat Keras)</h3>
+<p><b>Pengertian:</b> hardware adalah bagian komputer yang memiliki bentuk fisik dan dapat dilihat atau disentuh.</p>
+<b>Kelompok hardware berdasarkan fungsinya:</b>
+<ul>
+<li><b>Input:</b> memasukkan data, misalnya keyboard, mouse, mikrofon, dan scanner.</li>
+<li><b>Process:</b> mengolah instruksi dan data, terutama CPU/prosesor.</li>
+<li><b>Output:</b> menampilkan hasil, misalnya monitor, printer, dan speaker.</li>
+<li><b>Storage:</b> menyimpan data, misalnya HDD, SSD, flashdisk, dan kartu memori.</li>
+<li><b>Memori utama:</b> RAM menyimpan data sementara saat program berjalan; isinya umumnya hilang ketika daya dimatikan.</li>
+</ul>
+<div class="note">Contoh alur: keyboard (input) → CPU (process) → monitor (output), sementara file dapat disimpan di SSD (storage).</div></article>
+
+<article class="chapter"><h3>3. Sistem Komputer dan Sistem Bilangan</h3>
+<p>Sistem komputer adalah kesatuan <b>hardware, software, dan brainware</b> (manusia/pengguna) yang bekerja bersama untuk menerima input, memproses data, menyimpan, dan menghasilkan output.</p>
+<ul>
+<li><b>Input:</b> data atau perintah yang dimasukkan.</li>
+<li><b>Process:</b> pengolahan data oleh CPU dengan bantuan memori.</li>
+<li><b>Output:</b> informasi atau hasil pengolahan.</li>
+<li><b>Storage:</b> penyimpanan data untuk digunakan kembali.</li>
+</ul>
+<p>Komputer menggunakan data digital berupa bit. Satu bit bernilai 0 atau 1, sedangkan 8 bit disebut 1 byte. Sistem bilangan yang sering dipelajari adalah biner (basis 2), oktal (basis 8), desimal (basis 10), dan heksadesimal (basis 16).</p>
+<div class="note">Contoh: 1 byte = 8 bit. Biner 1010₂ sama dengan desimal 10₁₀.</div></article>
+
+<article class="chapter"><h3>4. Manajemen File dan Folder</h3>
+<p><b>Pengertian:</b> manajemen file adalah kegiatan mengatur file dan folder agar data mudah ditemukan, digunakan, dipindahkan, dan dicadangkan.</p>
+<ul>
+<li><b>File:</b> kumpulan data yang disimpan dengan nama dan format tertentu, misalnya tugas.docx atau foto.jpg.</li>
+<li><b>Folder:</b> wadah untuk mengelompokkan file dan folder lain.</li>
+<li><b>Ekstensi:</b> bagian akhir nama file yang menunjukkan jenis/format, misalnya .pdf, .docx, .xlsx, .jpg, dan .mp3.</li>
+<li><b>Rename:</b> mengganti nama; <b>Copy:</b> menyalin; <b>Cut:</b> memotong untuk dipindahkan; <b>Paste:</b> menempelkan; <b>Delete:</b> menghapus.</li>
+<li><b>Backup:</b> membuat salinan cadangan di media atau lokasi lain untuk mengurangi risiko kehilangan data.</li>
+</ul>
+<p><b>Tips pengelolaan:</b> gunakan nama file yang jelas, kelompokkan berdasarkan mata pelajaran/tanggal, hindari nama yang membingungkan, dan periksa lokasi penyimpanan sebelum menghapus file.</p>
+<div class="note">Contoh struktur: Dokumen Sekolah → Informatika → Tugas Excel → latihan.xlsx.</div></article>
+
+<article class="chapter"><h3>5. Sistem Bilangan: Biner, Oktal, Desimal, dan Heksadesimal</h3>
+<p><b>Pengertian:</b> sistem bilangan adalah cara menuliskan angka menggunakan kumpulan simbol tertentu. Bilangan komputer sering dibahas dalam empat sistem berikut.</p>
+<ul><li><b>Biner (basis 2):</b> hanya menggunakan angka 0 dan 1. Contoh: 1011₂.</li><li><b>Oktal (basis 8):</b> menggunakan angka 0 sampai 7. Contoh: 17₈.</li><li><b>Desimal (basis 10):</b> menggunakan angka 0 sampai 9. Ini sistem yang umum dipakai sehari-hari.</li><li><b>Heksadesimal/Hexa (basis 16):</b> menggunakan 0–9 dan A–F, dengan A=10, B=11, C=12, D=13, E=14, F=15.</li></ul>
+<h4>Nilai tempat</h4><p>Setiap posisi digit memiliki bobot pangkat dari basisnya. Contoh biner 1011₂ = (1×2³)+(0×2²)+(1×2¹)+(1×2⁰) = 8+0+2+1 = 11₁₀.</p>
+<h4>Contoh konversi</h4><ul><li>Desimal 10 = biner 1010₂.</li><li>Desimal 15 = oktal 17₈.</li><li>Desimal 255 = heksadesimal FF₁₆.</li><li>Biner 1111₂ = desimal 15 = heksadesimal F₁₆.</li></ul>
+<div class="note">Tips: untuk mengubah biner ke desimal, jumlahkan digit 1 dikalikan bobot 2 pangkat posisinya, mulai dari kanan dengan pangkat 0.</div></article>
+
+<article class="chapter"><h3>6. Cara Konversi Antar Sistem Bilangan</h3>
+<p>Untuk mengubah bilangan, perhatikan basis asal dan basis tujuan. Berikut cara konversi yang perlu dipahami.</p>
+
+<h4>A. Biner ke Desimal</h4>
+<p>Kalikan setiap digit biner dengan pangkat 2 sesuai posisi, dimulai dari pangkat 0 di sebelah kanan, lalu jumlahkan.</p>
+<div class="note">Contoh: 1011₂ = (1×2³) + (0×2²) + (1×2¹) + (1×2⁰) = 8+0+2+1 = <b>11₁₀</b>.</div>
+
+<h4>B. Desimal ke Biner</h4>
+<p>Bagi bilangan desimal dengan 2 berulang kali. Catat sisanya, kemudian baca sisa dari bawah ke atas.</p>
+<div class="note">Contoh: 13 ÷ 2 → sisa 1; 6 ÷ 2 → sisa 0; 3 ÷ 2 → sisa 1; 1 ÷ 2 → sisa 1. Baca dari bawah: <b>1101₂</b>.</div>
+
+<h4>C. Biner ke Oktal</h4>
+<p>Kelompokkan digit biner menjadi kelompok berisi 3 digit dari kanan. Tambahkan 0 di depan jika kelompok paling kiri kurang dari 3 digit. Ubah setiap kelompok menjadi satu digit oktal.</p>
+<div class="note">Contoh: 110101₂ → 110 | 101 → 6 | 5 = <b>65₈</b>.</div>
+
+<h4>D. Oktal ke Biner</h4>
+<p>Ganti setiap digit oktal dengan bentuk biner 3 digit.</p>
+<div class="note">Contoh: 47₈ → 4 = 100 dan 7 = 111, sehingga hasilnya <b>100111₂</b>.</div>
+
+<h4>E. Biner ke Heksadesimal</h4>
+<p>Kelompokkan digit biner menjadi kelompok 4 digit dari kanan. Tambahkan 0 di depan jika diperlukan. Ubah setiap kelompok menjadi satu digit heksadesimal.</p>
+<div class="note">Contoh: 11101010₂ → 1110 | 1010 → E | A = <b>EA₁₆</b>.</div>
+
+<h4>F. Heksadesimal ke Biner</h4>
+<p>Ganti setiap digit heksadesimal dengan bentuk biner 4 digit.</p>
+<div class="note">Contoh: 2F₁₆ → 2 = 0010 dan F = 1111, sehingga hasilnya 00101111₂ (atau <b>101111₂</b> tanpa nol di depan).</div>
+
+<h4>G. Desimal ke Oktal</h4>
+<p>Bagi bilangan desimal dengan 8 berulang kali. Catat sisa pembagian dan baca sisa dari bawah ke atas.</p>
+<div class="note">Contoh: 25 ÷ 8 = 3 sisa 1; 3 ÷ 8 = 0 sisa 3. Baca dari bawah: <b>31₈</b>.</div>
+
+<h4>H. Oktal ke Desimal</h4>
+<p>Kalikan setiap digit oktal dengan pangkat 8 sesuai posisinya, dimulai dari pangkat 0 di kanan, lalu jumlahkan.</p>
+<div class="note">Contoh: 31₈ = (3×8¹) + (1×8⁰) = 24+1 = <b>25₁₀</b>.</div>
+
+<h4>I. Desimal ke Heksadesimal</h4>
+<p>Bagi bilangan desimal dengan 16 berulang kali. Baca sisa dari bawah ke atas. Sisa 10–15 ditulis sebagai A–F.</p>
+<div class="note">Contoh: 255 ÷ 16 = 15 sisa 15 (F); 15 ÷ 16 = 0 sisa 15 (F). Hasilnya <b>FF₁₆</b>.</div>
+
+<h4>J. Heksadesimal ke Desimal</h4>
+<p>Kalikan setiap digit dengan pangkat 16 sesuai posisinya, lalu jumlahkan. Ingat A=10, B=11, C=12, D=13, E=14, dan F=15.</p>
+<div class="note">Contoh: 2F₁₆ = (2×16¹) + (15×16⁰) = 32+15 = <b>47₁₀</b>.</div>
+
+<h4>K. Oktal ke Heksadesimal dan Heksadesimal ke Oktal</h4>
+<p>Cara mudahnya adalah mengubah bilangan asal menjadi biner terlebih dahulu, kemudian kelompokkan biner ke tujuan:</p>
+<ul>
+<li><b>Oktal → Heksadesimal:</b> ubah tiap digit oktal menjadi 3 bit biner, lalu kelompokkan ulang menjadi 4 bit dari kanan.</li>
+<li><b>Heksadesimal → Oktal:</b> ubah tiap digit heksadesimal menjadi 4 bit biner, lalu kelompokkan ulang menjadi 3 bit dari kanan.</li>
+</ul>
+<div class="note">Contoh: 17₈ → 001 111₂ → 1111₂ = <b>F₁₆</b>. Sebaliknya, F₁₆ = 1111₂ → 001 111₂ = <b>17₈</b>.</div>
+<p><b>Tips mengingat:</b> biner ke oktal dikelompokkan 3 bit; biner ke heksadesimal dikelompokkan 4 bit. Jika mengubah dari desimal ke basis lain, gunakan pembagian berulang. Jika mengubah ke desimal, gunakan nilai tempat/pangkat basis.</p>
+</article>
+
+<article class="chapter"><h3>7. Kode ASCII</h3><p><b>Pengertian:</b> ASCII (American Standard Code for Information Interchange) adalah standar pengkodean untuk mewakili huruf, angka, tanda baca, dan karakter kontrol menggunakan bilangan. ASCII standar menggunakan 7 bit, sehingga memiliki 128 kode (0–127).</p>
+<ul><li>Huruf kapital A memiliki kode desimal 65.</li><li>Huruf kecil a memiliki kode desimal 97.</li><li>Angka karakter '0' memiliki kode desimal 48.</li><li>Spasi memiliki kode desimal 32.</li></ul>
+<p>Komputer menyimpan dan memproses data sebagai bit. ASCII menjadi salah satu cara untuk merepresentasikan karakter menjadi angka.</p><div class="note">Perhatikan perbedaan angka 5 sebagai nilai bilangan dan karakter '5'. Dalam ASCII, karakter '5' memiliki kode 53.</div>
+</article>
+<article class="chapter"><h3>8. Microsoft Word / Pengolah Kata</h3>
+<p><b>Pengertian:</b> Microsoft Word adalah aplikasi pengolah kata untuk membuat, mengedit, memformat, menyimpan, dan mencetak dokumen. Alternatifnya antara lain LibreOffice Writer dan Google Docs.</p>
+<b>Fitur dasar Word:</b>
+<ul>
+<li><b>Font:</b> mengatur jenis, ukuran, dan warna huruf.</li>
+<li><b>Bold, Italic, Underline:</b> menebalkan, memiringkan, dan menggarisbawahi teks.</li>
+<li><b>Alignment:</b> mengatur perataan kiri, tengah, kanan, atau rata kiri-kanan (justify).</li>
+<li><b>Paragraph:</b> mengatur spasi, indentasi, dan jarak antarparagraf.</li>
+<li><b>Insert:</b> menyisipkan tabel, gambar, nomor halaman, bentuk, dan simbol.</li>
+<li><b>Layout:</b> mengatur margin, orientasi halaman (portrait/landscape), dan ukuran kertas.</li>
+<li><b>Save/Save As:</b> menyimpan dokumen atau menyimpan salinan dengan nama/lokasi/format lain.</li>
+</ul>
+<p>Format dokumen Word modern umumnya <b>.docx</b>. PDF sering dipakai untuk membagikan dokumen dengan tata letak yang lebih konsisten.</p>
+<div class="note">Tips: gunakan Styles/Heading untuk membuat judul dan subjudul konsisten serta memudahkan pembuatan daftar isi.</div></article>
+
+<article class="chapter"><h3>9. Microsoft Excel / Pengolah Angka</h3>
+<p>Excel adalah aplikasi spreadsheet untuk mengolah data dalam lembar kerja berbentuk baris dan kolom.</p>
+<ul>
+<li><b>Workbook:</b> satu file buku kerja; <b>Worksheet:</b> lembar kerja di dalam workbook.</li>
+<li><b>Cell/Sel:</b> pertemuan baris dan kolom, misalnya B3. <b>Range:</b> kumpulan sel, misalnya A1:A10.</li>
+<li><b>Kolom:</b> ditandai huruf; <b>baris:</b> ditandai angka.</li>
+<li><b>Rumus:</b> diawali tanda sama dengan (=).</li>
+<li><b>SUM:</b> total; <b>AVERAGE:</b> rata-rata; <b>MAX:</b> nilai terbesar; <b>MIN:</b> nilai terkecil; <b>COUNT:</b> menghitung sel yang berisi angka.</li>
+<li><b>IF:</b> menguji kondisi dan menghasilkan nilai jika benar atau salah. Contoh: <code>=IF(B2&gt;=75;"Lulus";"Remedial")</code>.</li>
+</ul>
+<div class="note">Contoh: =SUM(B2:B6) menjumlahkan nilai B2 sampai B6. Pemisah argumen rumus dapat berupa titik koma (;) atau koma (,) bergantung pengaturan aplikasi.</div></article>
+
+<article class="chapter"><h3>10. Shortcut Keyboard</h3>
+<p>Shortcut adalah kombinasi tombol untuk menjalankan perintah lebih cepat. Berikut shortcut umum di Windows dan banyak aplikasi Linux:</p>
+<ul>
+<li><b>Ctrl + C:</b> salin (Copy).</li>
+<li><b>Ctrl + X:</b> potong (Cut).</li>
+<li><b>Ctrl + V:</b> tempel (Paste).</li>
+<li><b>Ctrl + Z:</b> batalkan tindakan (Undo).</li>
+<li><b>Ctrl + Y:</b> ulangi tindakan (Redo) pada banyak aplikasi.</li>
+<li><b>Ctrl + A:</b> pilih semua (Select All).</li>
+<li><b>Ctrl + S:</b> simpan (Save).</li>
+<li><b>Ctrl + P:</b> cetak (Print).</li>
+<li><b>Ctrl + F:</b> cari (Find).</li>
+<li><b>Ctrl + N:</b> dokumen/jendela baru; <b>Ctrl + O:</b> buka file.</li>
+<li><b>Alt + Tab:</b> berpindah antarjendela aplikasi.</li>
+<li><b>F2:</b> mengganti nama file terpilih di File Manager.</li>
+<li><b>Ctrl + Shift + N:</b> membuat folder baru pada banyak File Manager.</li>
+<li><b>Ctrl + B / Ctrl + I / Ctrl + U:</b> Bold, Italic, dan Underline di Word dan aplikasi pengolah kata.</li>
+</ul>
+<div class="note">Catatan: beberapa shortcut dapat berbeda menurut sistem operasi, aplikasi, atau pengaturan keyboard.</div></article>
+
+<article class="chapter"><h3>8. Fungsi dan Rumus Excel</h3><p><b>Pengertian:</b> IF adalah fungsi logika Excel untuk memeriksa suatu kondisi. Jika kondisi benar, Excel memberikan hasil pertama; jika salah, memberikan hasil kedua. Konsep ELSE diwakili oleh bagian nilai_jika_salah.</p>
+<p><b>Bentuk rumus:</b> <code>=IF(kondisi; nilai_jika_benar; nilai_jika_salah)</code></p>
+<p>Contoh: <code>=IF(B2&gt;=75;"Lulus";"Remedial")</code>. Jika nilai pada B2 minimal 75, hasilnya Lulus; jika kurang, hasilnya Remedial. Pada beberapa pengaturan Excel, pemisah argumen menggunakan koma (,) bukan titik koma (;).</p>
+<h4>Contoh fungsi pengolahan data</h4><ul><li><b>MAX:</b> mencari nilai terbesar. Contoh <code>=MAX(B2:B10)</code>.</li><li><b>MIN:</b> mencari nilai terkecil. Contoh <code>=MIN(B2:B10)</code>.</li><li><b>AVERAGE:</b> menghitung rata-rata. Contoh <code>=AVERAGE(B2:B10)</code>.</li><li><b>SUM:</b> menjumlahkan seluruh angka. Contoh <code>=SUM(B2:B10)</code>.</li><li><b>COUNT:</b> menghitung banyak sel yang berisi angka. Contoh <code>=COUNT(B2:B10)</code>.</li></ul>
+<div class="note">Catatan: “total” biasanya dihitung dengan fungsi SUM, sedangkan rata-rata menggunakan AVERAGE.</div></article>
+</div><div class="panel"><div class="top"><h2>Kuis Informatika</h2><button class="btn reset" onclick="reset('info')">Ulangi kuis</button></div><p class="muted">50 soal pilihan ganda.</p><div id="info-quiz"></div><div class="bar"><span id="info-bar"></span></div><button class="btn" onclick="grade('info')">Periksa Jawaban</button><div id="info-result"></div></div></section>
+
+
+<section id="ipas" class="hidden"><div class="top"><button class="btn back" onclick="home()">← Kembali</button><b>MODUL IPAS</b></div>
+<div class="panel"><h2>Materi IPAS Kelas X</h2><p class="muted">Rangkuman Bab 1–4 sesuai kisi-kisi ujian.</p>
+<article class="chapter"><h3>BAB 1 – Makhluk Hidup dan Lingkungannya</h3>
+<h4>A. Ciri-Ciri Makhluk Hidup</h4><p>Makhluk hidup memiliki ciri: bernapas, bergerak, tumbuh dan berkembang, berkembang biak, peka terhadap rangsangan, membutuhkan nutrisi, mengeluarkan zat sisa (ekskresi), dan beradaptasi. Fotosintesis adalah proses tumbuhan membuat makanan dengan bantuan cahaya, air, dan karbon dioksida.</p>
+<h4>B. Lingkungan Hidup</h4><p>Lingkungan hidup adalah segala sesuatu di sekitar organisme yang memengaruhi kehidupannya. Komponen <b>biotik</b> adalah makhluk hidup (manusia, hewan, tumbuhan, jamur, bakteri), sedangkan <b>abiotik</b> adalah benda tak hidup (air, tanah, udara, cahaya, suhu, batu).</p>
+<h4>C. Interaksi Antarkomponen Ekosistem</h4><p>Ekosistem merupakan hubungan timbal balik komponen biotik dan abiotik. Simbiosis mutualisme: kedua pihak untung (lebah–bunga); komensalisme: satu untung, pihak lain tidak dirugikan (anggrek–pohon); parasitisme: satu untung, pihak lain dirugikan (benalu–pohon). Predasi adalah pemangsaan, kompetisi adalah persaingan. Rantai makanan menunjukkan aliran energi: rumput → belalang → katak → ular → elang. Produsen membuat makanan, konsumen memakan organisme lain, pengurai menguraikan sisa makhluk hidup.</p>
+<h4>D. Pencemaran Lingkungan</h4><p>Pencemaran adalah masuknya zat/energi yang menurunkan kualitas lingkungan. Jenisnya: pencemaran udara (asap kendaraan), air (limbah sungai), tanah (sampah atau bahan kimia), dan suara (kebisingan). Dampaknya antara lain gangguan kesehatan dan rusaknya ekosistem. Pencegahan: 3R (Reduce, Reuse, Recycle), mengolah limbah, mengurangi plastik, dan penghijauan.</p></article>
+<article class="chapter"><h3>BAB 2 – Zat dan Perubahannya</h3>
+<h4>A. Klasifikasi Materi</h4><p>Materi adalah segala sesuatu yang memiliki massa dan menempati ruang. Wujud materi: padat (bentuk dan volume tetap), cair (volume tetap, bentuk mengikuti wadah), gas (bentuk dan volume mengikuti wadah). Berdasarkan komposisi: zat tunggal terdiri atas unsur (misalnya Fe, Au, O₂) dan senyawa (H₂O, CO₂); campuran homogen tercampur merata (air garam), heterogen tidak merata (air dan pasir).</p>
+<h4>B. Sifat Materi dan Pengukurannya</h4><p>Sifat fisika dapat diamati tanpa membentuk zat baru, misalnya warna, massa, volume, massa jenis, titik didih. Sifat kimia berkaitan dengan kemampuan bereaksi, misalnya mudah terbakar atau berkarat. Besaran dan alat ukur: panjang–penggaris (m), massa–neraca (kg), waktu–stopwatch (s), suhu–termometer (K atau °C), volume–gelas ukur (mL/cm³).</p><div class="note"><b>Rumus massa jenis:</b> ρ = m/V. Contoh: massa 100 g dan volume 20 cm³, maka ρ = 100/20 = 5 g/cm³.</div>
+<h4>C. Perubahan Materi</h4><p>Perubahan fisika tidak menghasilkan zat baru (es mencair, air menguap, kertas dipotong). Perubahan kimia menghasilkan zat baru (besi berkarat, kayu terbakar, makanan membusuk). Perubahan wujud: mencair padat→cair; membeku cair→padat; menguap cair→gas; mengembun gas→cair; menyublim padat→gas; mengkristal/deposisi gas→padat.</p>
+<h4>D. Bahan Berbahaya dan Beracun (B3)</h4><p>B3 adalah bahan yang karena sifat atau konsentrasinya dapat membahayakan kesehatan dan lingkungan. Contoh: merkuri (beracun), asam sulfat (korosif), pestisida (dapat beracun), bensin (mudah terbakar). Kenali simbol beracun, korosif, mudah terbakar, mudah meledak, dan bahaya lingkungan. Ikuti label, gunakan pelindung yang sesuai, jangan mencampur bahan sembarangan, dan jangan membuang limbah B3 ke lingkungan.</p></article>
+<article class="chapter"><h3>BAB 3 – Energi dan Perubahannya</h3>
+<h4>A. Energi dan Usaha</h4><p>Energi adalah kemampuan melakukan usaha atau menyebabkan perubahan. Energi kinetik dimiliki benda karena bergerak; energi potensial karena posisi/ketinggian. Usaha terjadi ketika gaya menyebabkan perpindahan searah komponen gaya.</p><div class="note"><b>Rumus:</b><br>Energi kinetik: Ek = ½mv² (joule).<br>Energi potensial: Ep = mgh (joule).<br>Usaha: W = F × s (joule, jika gaya searah perpindahan).<br>m = massa (kg), v = kecepatan (m/s), g ≈ 10 m/s², h = tinggi (m), F = gaya (N), s = perpindahan (m).</div>
+<h4>B. Energi Terbarukan dan Tidak Terbarukan</h4><p>Energi terbarukan dapat pulih secara alami dalam skala waktu relatif singkat, contohnya matahari, angin, air, panas bumi, dan biomassa. Energi tidak terbarukan persediaannya terbatas dan terbentuk sangat lama, contohnya batu bara, minyak bumi, gas alam, dan uranium.</p>
+<h4>C. Perubahan Energi</h4><p>Energi dapat berubah bentuk. Lampu: listrik→cahaya dan panas; kipas: listrik→gerak; setrika: listrik→panas; speaker: listrik→bunyi; kompor gas: kimia→panas; panel surya: cahaya→listrik. Hukum kekekalan energi: energi tidak dapat diciptakan atau dimusnahkan, tetapi dapat berubah bentuk atau berpindah.</p></article>
+<article class="chapter"><h3>BAB 4 – Bumi dan Antariksa</h3>
+<h4>A. Sistem Galaksi</h4><p>Galaksi adalah kumpulan bintang, gas, debu, dan materi lain yang terikat gravitasi. Tata surya berada di Galaksi Bima Sakti. Bentuk galaksi antara lain spiral, elips, dan tidak beraturan.</p>
+<h4>B. Sistem Tata Surya</h4><p>Tata surya terdiri atas Matahari dan benda langit yang terikat gravitasinya. Urutan planet dari Matahari: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus. Jupiter terbesar; Venus terpanas; Mars dikenal sebagai planet merah; Saturnus memiliki cincin yang jelas.</p>
+<h4>C. Gravitasi</h4><p>Gravitasi adalah gaya tarik antara benda yang memiliki massa. Gravitasi membuat benda jatuh ke Bumi dan menjaga planet tetap mengorbit Matahari. Secara umum, massa lebih besar menghasilkan gaya gravitasi lebih besar, sedangkan jarak lebih jauh menghasilkan gaya lebih kecil.</p><div class="note">Hukum gravitasi Newton: F = G(m₁m₂/r²), dengan G konstanta gravitasi, m₁ dan m₂ massa benda, serta r jarak antara pusat kedua benda.</div>
+<h4>D. Struktur Bumi</h4><p>Lapisan utama Bumi dari luar ke dalam: kerak (lapisan terluar), mantel (lapisan sangat tebal di bawah kerak), inti luar (terutama besi dan nikel cair), inti dalam (terutama besi dan nikel padat).</p>
+<h4>E. Medan Magnet</h4><p>Medan magnet adalah daerah di sekitar magnet yang masih mengalami pengaruh gaya magnet. Kutub senama tolak-menolak, kutub berbeda tarik-menarik. Bumi memiliki medan magnet yang membantu melindungi Bumi dari sebagian partikel bermuatan dari Matahari. Kompas memanfaatkan medan magnet Bumi.</p>
+<h4>F. Gerak Bumi</h4><p><b>Rotasi</b> adalah perputaran Bumi pada porosnya, sekitar 24 jam, dari barat ke timur. Akibatnya antara lain siang-malam dan perbedaan waktu. <b>Revolusi</b> adalah gerak Bumi mengelilingi Matahari, sekitar 365¼ hari. Bersama kemiringan sumbu Bumi, revolusi menyebabkan pergantian musim di wilayah yang mengalami empat musim serta perubahan lama siang dan malam sepanjang tahun.</p></article>
+</div><div class="panel"><div class="top"><h2>Kuis IPAS</h2><button class="btn reset" onclick="reset('ipas')">Ulangi kuis</button></div><p class="muted">50 soal pilihan ganda dari Bab 1–4.</p><div id="ipas-quiz"></div><div class="bar"><span id="ipas-bar"></span></div><button class="btn" onclick="grade('ipas')">Periksa Jawaban</button><div id="ipas-result"></div></div></section>
+
+<section id="mtk" class="hidden"><div class="top"><button class="btn back" onclick="home()">← Kembali</button><b>MODUL MATEMATIKA</b></div>
+<div class="panel"><h2>Materi Matematika</h2><p class="muted">Ringkasan konsep dan rumus penting untuk setiap bab.</p>
+<article class="chapter"><h3>1. Eksponen (Pangkat)</h3><p><b>Pengertian:</b> eksponen menyatakan perkalian berulang dari bilangan yang sama. Pada aⁿ, a disebut bilangan pokok dan n disebut pangkat.</p>
+<ul><li>aᵐ × aⁿ = aᵐ⁺ⁿ</li><li>aᵐ ÷ aⁿ = aᵐ⁻ⁿ (untuk a ≠ 0)</li><li>(aᵐ)ⁿ = aᵐⁿ</li><li>(ab)ⁿ = aⁿbⁿ</li><li>a⁰ = 1 (untuk a ≠ 0)</li><li>a⁻ⁿ = 1/aⁿ (untuk a ≠ 0)</li></ul>
+<p>Contoh: 2³ = 2×2×2 = 8.</p></article>
+<article class="chapter"><h3>2. SPLDV (Sistem Persamaan Linear Dua Variabel)</h3><p><b>Pengertian:</b> dua persamaan linear yang memiliki dua variabel, biasanya x dan y, dan harus dipenuhi secara bersamaan.</p>
+<p>Bentuk umum: a₁x+b₁y=c₁ dan a₂x+b₂y=c₂.</p><p><b>Metode penyelesaian:</b> eliminasi (menghilangkan salah satu variabel), substitusi (mengganti variabel dengan bentuk yang setara), dan grafik (mencari titik potong dua garis).</p>
+<p>Contoh: x+y=7 dan x−y=1. Jumlahkan kedua persamaan: 2x=8, sehingga x=4 dan y=3.</p></article>
+<article class="chapter"><h3>3. SPLTV (Sistem Persamaan Linear Tiga Variabel)</h3><p><b>Pengertian:</b> sistem yang terdiri dari tiga persamaan linear dengan tiga variabel, biasanya x, y, dan z.</p>
+<p>Bentuk umum: a₁x+b₁y+c₁z=d₁, a₂x+b₂y+c₂z=d₂, dan a₃x+b₃y+c₃z=d₃.</p>
+<p><b>Metode:</b> eliminasi dan substitusi. Umumnya, eliminasi satu variabel dari dua pasang persamaan untuk membentuk SPLDV, lalu selesaikan dan substitusikan kembali.</p>
+<div class="note">Kerjakan secara teliti dan lakukan pengecekan dengan memasukkan nilai x, y, z ke ketiga persamaan awal.</div></article>
+<article class="chapter"><h3>4. SPtL (Sistem Pertidaksamaan Linear)</h3><p><b>Pengertian:</b> kumpulan dua atau lebih pertidaksamaan linear yang harus dipenuhi secara bersamaan. Untuk dua variabel, penyelesaiannya sering digambarkan sebagai daerah pada bidang koordinat.</p>
+<ul><li>Tanda pertidaksamaan: &lt;, &gt;, ≤, ≥.</li><li>Garis batas menggunakan tanda ≤ atau ≥ jika garisnya termasuk daerah solusi.</li><li>Untuk tanda &lt; atau &gt;, garis batas tidak termasuk solusi.</li><li>Uji titik (misalnya (0,0), jika memungkinkan) untuk menentukan sisi daerah yang memenuhi.</li></ul>
+<p>Contoh: x≥0, y≥0, dan x+y≤6. Daerah penyelesaian berada di kuadran I dan di bawah garis x+y=6.</p></article>
+<article class="chapter"><h3>5. Barisan</h3><p><b>Pengertian:</b> barisan adalah susunan bilangan yang mengikuti pola atau aturan tertentu. Setiap bilangan disebut suku.</p>
+<p><b>Barisan aritmetika:</b> memiliki beda tetap (b). Rumus suku ke-n: Uₙ = a+(n−1)b, dengan a suku pertama.</p>
+<p><b>Barisan geometri:</b> memiliki rasio tetap (r). Rumus suku ke-n: Uₙ = a·rⁿ⁻¹.</p>
+<p>Contoh aritmetika: 3, 6, 9, 12, ... (beda 3). Contoh geometri: 2, 4, 8, 16, ... (rasio 2).</p></article>
+<article class="chapter"><h3>6. Deret</h3><p><b>Pengertian:</b> deret adalah hasil penjumlahan suku-suku dalam suatu barisan.</p>
+<p><b>Deret aritmetika:</b> Sₙ = n/2 × (2a+(n−1)b), atau Sₙ = n/2 × (a+Uₙ).</p>
+<p><b>Deret geometri:</b> untuk r ≠ 1, Sₙ = a(rⁿ−1)/(r−1), atau bentuk setara Sₙ = a(1−rⁿ)/(1−r).</p>
+<p>Contoh: barisan 2, 4, 6, 8 memiliki deret 2+4+6+8=20.</p><div class="note">Bedakan: barisan adalah daftar suku, sedangkan deret adalah penjumlahan suku-suku tersebut.</div></article>
+</div><div class="panel"><div class="top"><h2>Kuis Matematika</h2><button class="btn reset" onclick="reset('mtk')">Ulangi kuis</button></div><p class="muted">50 soal pilihan ganda.</p><div id="mtk-quiz"></div><div class="bar"><span id="mtk-bar"></span></div><button class="btn" onclick="grade('mtk')">Periksa Jawaban</button><div id="mtk-result"></div></div></section>
+
+<section id="eng" class="hidden"><div class="top"><button class="btn back" onclick="home()">← Kembali</button><b>MODUL BAHASA INGGRIS</b></div>
+<div class="panel"><h2>Materi Bahasa Inggris Kelas X</h2><p class="muted">Materi lengkap berdasarkan kisi-kisi: pengertian, tujuan, struktur, ciri kebahasaan, pola kalimat, dan contoh.</p>
+
+<article class="chapter"><h3>1. Self-Introduction (Perkenalan Diri)</h3>
+<p><b>Pengertian:</b> self-introduction adalah kegiatan memperkenalkan diri kepada orang lain, biasanya saat bertemu orang baru, di kelas, atau dalam situasi formal.</p>
+<b>Informasi yang dapat disampaikan:</b><ul><li>Greeting: sapaan, misalnya Hello, Good morning, atau Hi.</li><li>Name: nama, misalnya My name is ... / I am ...</li><li>Age: umur, misalnya I am sixteen years old.</li><li>Origin/address: asal atau tempat tinggal, misalnya I come from Indonesia / I live in Depok.</li><li>School/class: sekolah atau kelas, misalnya I study at ... / I am in grade ten.</li><li>Hobby and interest: hobi, misalnya My hobby is reading.</li><li>Closing: penutup, misalnya Nice to meet you.</li></ul>
+<p><b>Contoh:</b> “Good morning. My name is Rani. I am sixteen years old. I come from Indonesia. I study at a vocational high school. My hobby is drawing. Nice to meet you.”</p>
+<div class="note"><b>Ungkapan penting:</b> What is your name? = Siapa namamu? Where do you live? = Di mana kamu tinggal? What is your hobby? = Apa hobimu?</div></article>
+
+<article class="chapter"><h3>2. Narrative Text</h3>
+<p><b>Pengertian:</b> narrative text adalah teks yang menceritakan rangkaian peristiwa atau cerita, umumnya untuk menghibur pembaca dan kadang menyampaikan pesan moral.</p>
+<b>Tujuan:</b> to entertain the readers (menghibur pembaca) dan dapat memberikan moral lesson (pesan moral).</p>
+<b>Struktur:</b><ol><li>Orientation: memperkenalkan tokoh, waktu, dan tempat.</li><li>Complication: masalah atau konflik mulai muncul.</li><li>Resolution: masalah diselesaikan.</li><li>Re-orientation/Coda: penutup atau pesan moral; bagian ini bisa ada atau tidak.</li></ol>
+<b>Ciri kebahasaan:</b><ul><li>Umumnya menggunakan Simple Past Tense.</li><li>Menggunakan action verbs: went, ran, helped, found.</li><li>Menggunakan time connectives: once upon a time, one day, then, finally.</li><li>Sering memakai tokoh dan dialog.</li></ul>
+<p><b>Contoh cerita yang dipelajari:</b></p>
+<h4>a. The Travelers and the Purse</h4><p>Dua orang pelancong menemukan sebuah dompet. Salah seorang berkata bahwa ia telah menemukan dompet itu dan ingin menyimpannya. Temannya mengingatkan bahwa mereka sebaiknya mengatakan “we found a purse” karena mereka sedang bersama. Ketika pemilik dompet datang mencari barangnya, orang yang memegang dompet berkata bahwa ia akan mendapat masalah. Temannya menjawab bahwa sebelumnya ia mengaku menemukan dompet itu sendiri, sehingga sekarang ia juga harus menghadapi akibatnya sendiri. <b>Pesan moral:</b> teman seharusnya berbagi tanggung jawab, bukan hanya berbagi keuntungan; kejujuran dan kebersamaan itu penting.</p>
+<h4>b. The Tortoise</h4><p>Dalam kisah fabel tentang kura-kura, kura-kura sering digambarkan sebagai tokoh yang bergerak lambat tetapi tekun dan tidak mudah menyerah. Cerita kura-kura mengajarkan agar tidak meremehkan orang lain dan tetap berusaha dengan sabar. Jika cerita yang digunakan di buku memiliki rangkaian peristiwa khusus, cocokkan detail tokoh dan kejadian dengan teks asli di buku.</p>
+<div class="note">Saat menjawab soal narrative, cari siapa tokohnya (who), tempat/waktu (where/when), masalah (problem), penyelesaian (solution), dan pesan moral (moral value).</div></article>
+
+<article class="chapter"><h3>3. Descriptive Text</h3>
+<p><b>Pengertian:</b> descriptive text adalah teks yang menggambarkan orang, tempat, hewan, atau benda secara khusus agar pembaca dapat membayangkannya.</p>
+<p><b>Tujuan:</b> to describe a particular person, place, animal, or thing (menggambarkan objek tertentu).</p>
+<b>Struktur:</b><ol><li>Identification: mengenalkan objek yang akan dideskripsikan.</li><li>Description: menjelaskan ciri, bagian, sifat, warna, ukuran, atau karakteristik objek.</li></ol>
+<b>Ciri kebahasaan:</b><ul><li>Sering menggunakan Simple Present Tense.</li><li>Menggunakan adjectives (kata sifat), seperti beautiful, tall, friendly, clean, large.</li><li>Menggunakan linking verbs, seperti is, am, are, has, dan have.</li><li>Menggunakan kata benda khusus, misalnya my school, Borobudur Temple, atau my cat.</li></ul>
+<p><b>Contoh singkat:</b> “My cat is named Milo. It has soft white fur and blue eyes. It is friendly and playful. Milo likes sleeping near the window.” Identification: My cat is named Milo. Description: kalimat-kalimat yang menjelaskan ciri dan kebiasaan Milo.</p></article>
+
+<article class="chapter"><h3>4. Reported Speech (Indirect Speech)</h3>
+<p><b>Pengertian:</b> reported speech adalah cara menyampaikan kembali perkataan seseorang tanpa mengutip kata-katanya secara langsung. Direct speech memakai tanda kutip, sedangkan reported speech tidak.</p>
+<p><b>Contoh:</b> Direct: She said, “I am tired.” → Reported: She said that she was tired.</p>
+<b>Perubahan tense yang umum (backshift) ketika reporting verb berbentuk lampau:</b><ul><li>Simple Present → Simple Past: am/is → was; are → were; work/works → worked.</li><li>Present Continuous → Past Continuous: am/is working → was working.</li><li>Present Perfect → Past Perfect: has finished → had finished.</li><li>Simple Past → Past Perfect: went → had gone.</li><li>Will → Would; can → could; may → might.</li></ul>
+<b>Perubahan kata keterangan yang umum:</b><ul><li>now → then</li><li>today → that day</li><li>yesterday → the day before</li><li>tomorrow → the next day</li><li>here → there</li><li>this → that; these → those</li></ul>
+<p><b>Statements:</b> said (that) + clause. Contoh: He said, “I like tea.” → He said (that) he liked tea.</p>
+<p><b>Questions:</b> gunakan asked, susunan kalimat pernyataan, dan tidak memakai do/does/did. Yes/no question memakai if/whether. Contoh: “Are you happy?” → She asked if I was happy. Wh-question mempertahankan kata tanya: “Where do you live?” → He asked where I lived.</p>
+<p><b>Commands/requests:</b> told/asked + object + to + verb. Contoh: “Open the door.” → The teacher told us to open the door. Larangan: told/asked + object + not to + verb.</p>
+<div class="note">Kata ganti juga menyesuaikan pembicara dan pendengar. Perubahan tense biasanya terjadi jika kata pelapor berbentuk lampau; jika fakta umum masih benar, tense kadang tetap.</div></article>
+
+<article class="chapter"><h3>5. Adjective in Series (Urutan Kata Sifat)</h3>
+<p><b>Pengertian:</b> adjective in series adalah penggunaan beberapa kata sifat sebelum kata benda. Urutannya biasanya mengikuti pola berikut:</p>
+<div class="note"><b>Opinion → Size → Age → Shape → Color → Origin → Material → Purpose → Noun</b></div>
+<ul><li>Opinion: beautiful, nice, interesting.</li><li>Size: big, small, tall.</li><li>Age: old, young, new.</li><li>Shape: round, square, long.</li><li>Color: red, blue, black.</li><li>Origin: Indonesian, Japanese, French.</li><li>Material: wooden, plastic, cotton, metal.</li><li>Purpose: sleeping (bag), cooking (pot).</li></ul>
+<p><b>Contoh:</b> a beautiful small old round red Italian wooden box. Dalam penggunaan sehari-hari, biasanya hanya dua atau tiga adjective agar kalimat terdengar alami: a beautiful red dress, an old wooden table.</p>
+<div class="note">Ingat: adjective menerangkan noun dan umumnya diletakkan sebelum noun dalam bahasa Inggris.</div></article>
+
+<article class="chapter"><h3>6. Tenses: Present, Past, dan Future</h3>
+<h4>A. Simple Present Tense</h4><p><b>Fungsi:</b> kebiasaan, fakta umum, dan keadaan yang berlaku sekarang.</p><p><b>Rumus verbal:</b> (+) S + V1(s/es) + O; (−) S + do/does + not + V1; (?) Do/Does + S + V1?</p><p><b>Rumus nominal:</b> S + am/is/are + complement. Contoh: She studies every day. / They are students.</p><p><b>Time signals:</b> always, usually, often, sometimes, every day, never.</p>
+<h4>B. Simple Past Tense</h4><p><b>Fungsi:</b> kejadian yang sudah selesai di masa lalu.</p><p><b>Rumus verbal:</b> (+) S + V2 + O; (−) S + did not + V1; (?) Did + S + V1?</p><p><b>Rumus nominal:</b> S + was/were + complement.</p><p><b>Time signals:</b> yesterday, last night, last week, two days ago, in 2020.</p><p>Contoh: I visited my grandmother yesterday. / She did not go to school.</p>
+<h4>C. Simple Future Tense</h4><p><b>Fungsi:</b> rencana, prediksi, atau kejadian yang akan datang.</p><p><b>Rumus:</b> (+) S + will + V1; (−) S + will not (won't) + V1; (?) Will + S + V1?</p><p><b>Be going to:</b> S + am/is/are + going to + V1, sering digunakan untuk rencana atau prediksi berdasarkan tanda yang terlihat.</p><p><b>Time signals:</b> tomorrow, next week, soon, next year.</p><p>Contoh: We will study tonight. / She is going to visit her aunt.</p>
+<div class="note"><b>Ingat:</b> setelah do/does/did dan will, kata kerja kembali ke bentuk dasar (V1). He/she/it pada Simple Present memakai V-s/es untuk kalimat positif verbal.</div></article>
+
+<article class="chapter"><h3>7. Personal Pronoun (Kata Ganti Orang)</h3>
+<p>Personal pronoun menggantikan nama orang atau benda agar tidak terus diulang.</p>
+<table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;border-bottom:1px solid #ddd">Subject</th><th style="text-align:left;border-bottom:1px solid #ddd">Object</th><th style="text-align:left;border-bottom:1px solid #ddd">Arti</th></tr>
+<tr><td>I</td><td>me</td><td>saya/aku</td></tr><tr><td>You</td><td>you</td><td>kamu/kalian</td></tr><tr><td>He</td><td>him</td><td>dia (laki-laki)</td></tr><tr><td>She</td><td>her</td><td>dia (perempuan)</td></tr><tr><td>It</td><td>it</td><td>itu (benda/hewan)</td></tr><tr><td>We</td><td>us</td><td>kami/kita</td></tr><tr><td>They</td><td>them</td><td>mereka</td></tr></table>
+<p><b>Subject pronoun</b> menjadi subjek: She is my friend. <b>Object pronoun</b> menjadi objek: I know her. Bentuk possessive adjective: my, your, his, her, its, our, their (diikuti noun). Possessive pronoun: mine, yours, his, hers, ours, theirs (berdiri sendiri).</p></article>
+
+<article class="chapter"><h3>8. Preposition (Kata Depan)</h3>
+<p>Preposition menunjukkan hubungan tempat, waktu, arah, atau posisi.</p>
+<b>A. Prepositions of place:</b><ul><li>in: di dalam area/ruang — in the room, in Indonesia.</li><li>on: di atas permukaan — on the table.</li><li>at: titik/lokasi tertentu — at the bus stop, at school.</li><li>under: di bawah; behind: di belakang; beside/next to: di samping; between: di antara dua; in front of: di depan.</li></ul>
+<b>B. Prepositions of time:</b><ul><li>at: waktu spesifik — at 7 o'clock, at noon.</li><li>on: hari/tanggal — on Monday, on 8 December.</li><li>in: bulan, tahun, musim, atau bagian hari — in July, in 2026, in the morning.</li></ul>
+<b>C. Prepositions of movement:</b><ul><li>to: menuju — go to school.</li><li>into: masuk ke dalam — walk into the room.</li><li>from: dari — come from Bandung.</li><li>across: menyeberangi; through: melewati bagian dalam.</li></ul>
+<div class="note">Petunjuk cepat waktu: at = jam tertentu, on = hari/tanggal, in = bulan/tahun/bagian hari.</div></article>
+
+<article class="chapter"><h3>9. Daily Routine (Kegiatan Sehari-hari)</h3>
+<p><b>Pengertian:</b> daily routine adalah kegiatan yang dilakukan secara teratur setiap hari. Biasanya diceritakan menggunakan Simple Present Tense.</p>
+<b>Contoh kosakata:</b><ul><li>wake up: bangun tidur</li><li>make the bed: merapikan tempat tidur</li><li>take a shower: mandi</li><li>get dressed: berpakaian</li><li>have breakfast: sarapan</li><li>go to school: pergi ke sekolah</li><li>study: belajar</li><li>have lunch: makan siang</li><li>do homework: mengerjakan PR</li><li>help my parents: membantu orang tua</li><li>have dinner: makan malam</li><li>go to bed: tidur</li></ul>
+<p><b>Contoh paragraf:</b> “I usually wake up at five o'clock. I take a shower and have breakfast. I go to school at six thirty. I study with my friends. After school, I do my homework and help my parents. At night, I prepare my books and go to bed at nine.”</p>
+<p><b>Adverbs of frequency:</b> always (selalu), usually (biasanya), often (sering), sometimes (kadang-kadang), rarely (jarang), never (tidak pernah). Umumnya diletakkan sebelum kata kerja utama: I usually study. Namun setelah be: She is always kind.</p></article>
+</div>
+<div class="panel"><div class="top"><h2>Kuis Bahasa Inggris</h2><button class="btn reset" onclick="reset('eng')">Ulangi kuis</button></div><p class="muted">50 soal pilihan ganda dari seluruh materi Bahasa Inggris.</p><div id="eng-quiz"></div><div class="bar"><span id="eng-bar"></span></div><button class="btn" onclick="grade('eng')">Periksa Jawaban</button><div id="eng-result"></div></div></section>
+
+</main><footer>Modul Belajar Semester 1 • Belajar tekun, jujur, dan berakhlak baik.</footer>
+<script>
+const Q={
+indo:[
+["Tujuan teks LHO adalah ...",["Menghibur dengan khayalan","Menyampaikan hasil pengamatan faktual","Mempromosikan barang","Menceritakan pengalaman"],1,"LHO menyajikan informasi berdasarkan pengamatan."],
+["Sifat informasi LHO seharusnya ...",["Objektif","Berlebihan","Rahasia","Imajinatif"],0,"Objektif berarti sesuai fakta."],
+["Pengenalan atau klasifikasi objek ada pada ...",["Koda","Krisis","Pernyataan umum","Reaksi"],2,"Pernyataan umum mengenalkan objek."],
+["Rincian ciri objek terdapat pada ...",["Deskripsi bagian","Orientasi","Abstraksi","Koda"],0,"Deskripsi bagian menguraikan ciri objek."],
+["Kalimat faktual adalah ...",["Bunga ini paling cantik","Menurutku kucing lucu","Daun mangga berbentuk lonjong","Aku suka pohon itu"],2,"Kalimat tersebut menyampaikan ciri yang dapat diamati."],
+["Monolog disampaikan oleh ...",["Satu pembicara","Dua kelompok","Banyak narasumber","Paduan suara"],0,"Monolog berpusat pada satu pembicara."],
+["Percakapan dua orang atau lebih disebut ...",["Monolog","Dialog","Narasi","Deskripsi"],1,"Dialog melibatkan beberapa pembicara."],
+["Kejelasan pengucapan kata disebut ...",["Gestur","Artikulasi","Properti","Latar"],1,"Artikulasi adalah kejelasan pengucapan."],
+["Naik-turun nada suara disebut ...",["Intonasi","Tema","Alur","Koda"],0,"Intonasi membantu menyampaikan maksud."],
+["Gerakan tubuh saat monolog disebut ...",["Amanat","Gestur","Konflik","Sudut pandang"],1,"Gestur adalah gerakan tubuh."],
+["Hikayat termasuk ...",["Prosa lama","Puisi modern","Drama baru","Artikel ilmiah"],0,"Hikayat merupakan prosa lama Melayu."],
+["Latar kerajaan dalam hikayat disebut ...",["Realistis","Istana-sentris","Objektif","Kontemporer"],1,"Istana-sentris berarti berpusat pada istana."],
+["Pengarang tidak diketahui disebut ...",["Anonim","Modern","Ilmiah","Individual"],0,"Anonim berarti tidak diketahui namanya."],
+["Peristiwa di luar logika disebut ...",["Observasi","Kemustahilan","Argumentasi","Klasifikasi"],1,"Kemustahilan melampaui logika sehari-hari."],
+["Kosakata lama disebut ...",["Arkais","Baku","Teknis","Serapan"],0,"Arkais adalah kata-kata lama."],
+["Benda mati seolah bertindak seperti manusia adalah ...",["Metafora","Personifikasi","Ironi","Simile"],1,"Personifikasi memberi sifat manusia pada benda."],
+["'Kutunggu seribu tahun' merupakan ...",["Hiperbola","Ironi","Metonimia","Litotes"],0,"Hiperbola melebih-lebihkan."],
+["'Dia bintang kelas' merupakan ...",["Simile","Metafora","Personifikasi","Ironi"],1,"Metafora adalah perbandingan langsung."],
+["Kata seperti, bagai, laksana menunjukkan ...",["Simile","Hiperbola","Ironi","Personifikasi"],0,"Simile menggunakan kata pembanding."],
+["Sindiran dengan ungkapan berlawanan disebut ...",["Metafora","Ironi","Personifikasi","Hiperbola"],1,"Ironi menyindir melalui ungkapan berlawanan."],
+["Anekdot biasanya berupa cerita singkat yang ...",["Lucu dan mengandung kritik","Berisi penelitian","Berisi petunjuk","Sejarah lengkap"],0,"Anekdot menghibur sekaligus menyampaikan kritik."],
+["Tujuan anekdot selain menghibur adalah ...",["Menyampaikan kritik","Menjual barang","Menjelaskan rumus","Membuat laporan"],0,"Anekdot sering menyindir fenomena sosial."],
+["Bagian munculnya masalah lucu disebut ...",["Krisis","Koda","Abstraksi","Orientasi"],0,"Krisis adalah inti masalah atau kejadian unik."],
+["Tanggapan terhadap krisis disebut ...",["Orientasi","Reaksi","Abstraksi","Pernyataan umum"],1,"Reaksi merupakan respons terhadap krisis."],
+["Pengenalan tokoh dan situasi disebut ...",["Orientasi","Krisis","Koda","Deskripsi manfaat"],0,"Orientasi memperkenalkan situasi dan tokoh."],
+["Kalimat definisi dalam LHO biasanya menjelaskan ...", ["Pendapat penulis", "Pengertian objek", "Konflik tokoh", "Humor cerita"], 1, "Kalimat definisi menerangkan pengertian objek."],
+["Kata 'adalah' sering digunakan dalam ...", ["Kalimat definisi", "Kalimat seru", "Kalimat tanya", "Kalimat perintah"], 0, "Kata adalah sering menandai definisi."],
+["Data hasil observasi harus diperoleh melalui ...", ["Dugaan", "Pengamatan", "Cerita teman", "Imajinasi"], 1, "Observasi dilakukan dengan mengamati objek."],
+["Bagian deskripsi manfaat menjelaskan ...", ["Kegunaan objek", "Nama pengarang", "Konflik cerita", "Tempat penerbitan"], 0, "Deskripsi manfaat memaparkan kegunaan objek."],
+["Bahasa LHO sebaiknya ...", ["Jelas dan baku", "Puitis berlebihan", "Penuh slang", "Membingungkan"], 0, "LHO memakai bahasa jelas dan baku."],
+["Sebelum melakukan observasi, kita perlu ...", ["Menentukan objek", "Menulis kesimpulan dahulu", "Mengarang data", "Menyalin pendapat"], 0, "Objek perlu ditentukan agar pengamatan terarah."],
+["Hasil pengamatan yang baik harus ...", ["Dapat dibuktikan", "Berdasarkan rumor", "Dilebih-lebihkan", "Dirahasiakan"], 0, "Informasi faktual dapat diperiksa kebenarannya."],
+["Monolog adalah penyampaian cerita oleh ...", ["Satu orang", "Dua orang", "Satu kelompok", "Penonton"], 0, "Monolog dilakukan oleh satu pembicara."],
+["Ekspresi wajah dalam monolog berfungsi untuk ...", ["Memperkuat pesan", "Mengganti naskah", "Menghilangkan suara", "Mengubah tema"], 0, "Ekspresi membantu menyampaikan emosi dan makna."],
+["Jeda saat berbicara berguna untuk ...", ["Memberi penekanan", "Mempercepat semua kata", "Menghapus isi", "Mengganti artikulasi"], 0, "Jeda memberi ruang bagi pendengar memahami pesan."],
+["Volume suara berkaitan dengan ...", ["Keras-lemahnya suara", "Cepat-lambat gerak", "Pilihan kostum", "Urutan cerita"], 0, "Volume mengatur tingkat kekuatan suara."],
+["Naskah monolog umumnya berisi ...", ["Ucapan satu tokoh", "Dialog banyak tokoh", "Daftar pustaka saja", "Tabel pengamatan"], 0, "Monolog berfokus pada ucapan satu tokoh."],
+["Hikayat sering mengandung nilai ...", ["Moral dan budaya", "Teknologi modern", "Eksperimen kimia", "Statistik ekonomi"], 0, "Hikayat mewariskan nilai moral dan budaya."],
+["Ciri kemustahilan dalam hikayat contohnya ...", ["Tokoh memiliki kesaktian luar biasa", "Tokoh pergi ke pasar", "Hujan turun", "Orang membaca buku"], 0, "Kesaktian luar biasa merupakan unsur kemustahilan."],
+["Hikayat biasanya diwariskan secara ...", ["Turun-temurun", "Lewat siaran langsung", "Melalui iklan", "Dalam laporan lab"], 0, "Hikayat berkembang sebagai sastra lama yang diwariskan."],
+["Nilai religius dalam hikayat berhubungan dengan ...", ["Kepercayaan kepada Tuhan", "Harga barang", "Cuaca", "Pakaian tokoh"], 0, "Nilai religius berkaitan dengan ajaran keagamaan."],
+["Amanat adalah ...", ["Pesan yang ingin disampaikan", "Tempat kejadian", "Nama tokoh", "Urutan paragraf"], 0, "Amanat merupakan pesan cerita."],
+["Alur maju menceritakan peristiwa secara ...", ["Urut dari awal ke akhir", "Acak tanpa hubungan", "Dari akhir ke awal saja", "Tanpa peristiwa"], 0, "Alur maju mengikuti urutan waktu."],
+["Majas litotes digunakan untuk ...", ["Merendahkan diri", "Melebihkan keadaan", "Menyamakan langsung", "Memberi sifat manusia"], 0, "Litotes mengecilkan kenyataan untuk merendah."],
+["Majas repetisi menggunakan ...", ["Pengulangan kata", "Pertentangan makna", "Perbandingan langsung", "Sindiran halus"], 0, "Repetisi menekankan pesan melalui pengulangan."],
+["Majas eufemisme bertujuan ...", ["Menghaluskan ungkapan", "Melebihkan fakta", "Meniru bunyi", "Mengulang kalimat"], 0, "Eufemisme mengganti ungkapan kasar dengan lebih halus."],
+["Teks anekdot sering mengangkat ...", ["Kejadian sehari-hari yang menyindir", "Petunjuk merakit alat", "Hasil penelitian", "Daftar belanja"], 0, "Anekdot sering mengkritik fenomena melalui cerita."],
+["Bagian koda dalam anekdot berisi ...", ["Penutup atau simpulan", "Pengenalan tokoh", "Puncak masalah", "Daftar istilah"], 0, "Koda merupakan bagian penutup."],
+["Abstraksi dalam anekdot berfungsi sebagai ...", ["Gambaran awal cerita", "Penyelesaian konflik", "Daftar fakta", "Kesimpulan laporan"], 0, "Abstraksi memberi gambaran awal cerita."],
+["Kritik dalam anekdot sebaiknya disampaikan secara ...", ["Menghibur dan cerdas", "Menghina tanpa alasan", "Mengancam", "Menyebarkan kabar palsu"], 0, "Anekdot menyampaikan kritik dengan cara menarik."]
+],
+pai:[
+["Fastabiqul khairat berarti ...",["Berlomba dalam kebaikan","Bersaing mencari harta","Menghindari tugas","Mencari pujian"],0,"Fastabiqul khairat berarti bersegera dalam kebaikan."],
+["Perintah berlomba dalam kebaikan terdapat pada ...",["Q.S. Al-Mā'idah/5:48","Q.S. Al-Fil/105:1","Q.S. Al-Ikhlas/112:1","Q.S. An-Nas/114:1"],0,"Q.S. Al-Mā'idah ayat 48 memuat perintah tersebut."],
+["Contoh fastabiqul khairat adalah ...",["Membantu teman belajar","Menyontek","Merendahkan teman","Menunda kebaikan"],0,"Membantu teman adalah amal baik."],
+["Kompetisi kebaikan dilakukan dengan ...",["Jujur dan ikhlas","Curang","Menghina pesaing","Mencari pujian"],0,"Kebaikan harus dilakukan dengan niat dan cara benar."],
+["Perbedaan di antara manusia menjadi kesempatan untuk ...",["Bermusuhan","Saling belajar dan berbuat baik","Merasa paling benar","Berhenti berbuat baik"],1,"Perbedaan dapat menjadi ujian dan kesempatan berbuat baik."],
+["Kompetisi sehat di sekolah adalah ...",["Belajar jujur untuk berprestasi","Menyembunyikan buku teman","Menyebar jawaban palsu","Mengganggu peserta"],0,"Kompetisi sehat mengutamakan usaha jujur."],
+["Pesan hadis tentang amal saleh adalah ...",["Segera berbuat baik saat ada kesempatan","Menunda sampai tua","Berbuat baik hanya saat dilihat","Mencari pujian"],0,"Hadis mendorong agar tidak menunda amal saleh."],
+["Teman kesulitan belajar, sebaiknya ...",["Membantu menjelaskan","Menertawakan","Membiarkan","Menyembunyikan catatan"],0,"Menolong teman adalah contoh kebaikan."],
+["Manusia akan kembali kepada Allah, hal ini terdapat dalam ...",["Q.S. Al-Mā'idah/5:48","Q.S. Al-Kautsar/108:1","Q.S. Al-Lahab/111:1","Q.S. Quraisy/106:1"],0,"Ayat 48 menyebut semua manusia kembali kepada Allah."],
+["Kompetisi kebaikan bukan untuk ...",["Menjadi sombong","Meningkatkan amal","Memberi manfaat","Memotivasi diri"],0,"Kompetisi tidak boleh menumbuhkan kesombongan."],
+["Q.S. At-Taubah/9:105 memerintahkan manusia untuk ...",["Bekerja dan beramal","Berdiam diri","Menghindari tanggung jawab","Mencari pujian"],0,"Ayat tersebut memerintahkan manusia bekerja dan beramal."],
+["Etos kerja adalah ...",["Sikap positif dan sungguh-sungguh","Hasil tanpa usaha","Menunda tugas","Bekerja tanpa aturan"],0,"Etos kerja mencakup disiplin dan tanggung jawab."],
+["Contoh etos kerja pelajar adalah ...",["Mengerjakan tugas tepat waktu","Menyalin tugas","Sering terlambat","Mengabaikan kewajiban"],0,"Menyelesaikan tugas tepat waktu menunjukkan disiplin."],
+["Yang bertentangan dengan etos kerja adalah ...",["Malas dan tidak bertanggung jawab","Tekun","Jujur","Disiplin"],0,"Malas bertentangan dengan etos kerja."],
+["Setelah berusaha maksimal, muslim sebaiknya ...",["Bertawakal kepada Allah","Berhenti berusaha","Menyalahkan orang","Menyombongkan diri"],0,"Tawakal dilakukan setelah ikhtiar."],
+["Bekerja dengan cara halal menunjukkan ...",["Kejujuran","Menghalalkan cara","Mengabaikan aturan","Mementingkan hasil saja"],0,"Islam mengajarkan usaha yang baik dan halal."],
+["Dalam At-Taubah/9:105 amal dilihat oleh ...",["Allah, Rasul-Nya, dan orang beriman","Tidak ada siapa pun","Hanya teman","Hanya keluarga"],0,"Bagian ayat menyebut Allah, Rasul-Nya, dan orang beriman."],
+["Tanggung jawab dalam kelompok adalah ...",["Menyelesaikan bagian tugas sendiri","Membebankan ke teman","Menghilang saat diskusi","Mengaku karya orang"],0,"Tanggung jawab berarti menuntaskan amanah."],
+["Menghargai waktu berarti ...",["Menggunakan waktu secara bermanfaat","Menunda terus","Datang sesuka hati","Mengabaikan jadwal"],0,"Disiplin waktu membantu tugas selesai."],
+["Syu'abul iman berarti ...",["Cabang-cabang iman","Rukun jual beli","Jenis pekerjaan","Aturan lomba"],0,"Syu'abul iman berarti cabang-cabang iman."],
+["Iman diwujudkan melalui ...",["Hati, lisan, perbuatan","Harta saja","Ucapan saja","Penampilan saja"],0,"Iman meliputi keyakinan, ucapan, dan amal."],
+["Contoh iman melalui hati adalah ...",["Meyakini Allah","Menyingkirkan duri","Mengucapkan salam","Membantu barang"],0,"Keyakinan merupakan bagian iman dalam hati."],
+["Contoh iman melalui lisan adalah ...",["Berkata jujur dan berzikir","Membersihkan kelas","Membantu tetangga","Merapikan jalan"],0,"Ucapan baik dan zikir termasuk amalan lisan."],
+["Menolong orang dan menjaga kebersihan termasuk iman melalui ...",["Perbuatan","Hati saja","Ingatan","Angan-angan"],0,"Amal nyata adalah bukti iman melalui perbuatan."],
+["Contoh cabang iman dalam hadis adalah ...",["Menyingkirkan gangguan dari jalan","Mengganggu pengguna jalan","Buang sampah sembarangan","Menyebarkan fitnah"],0,"Menyingkirkan gangguan dari jalan adalah cabang iman."],
+["Etos kerja berarti ...", ["Semangat dan sikap sungguh-sungguh dalam bekerja", "Bekerja hanya saat diawasi", "Menghindari tanggung jawab", "Mencari pujian"], 0, "Etos kerja adalah sikap positif dan sungguh-sungguh."],
+["Q.S. At-Taubah/9:105 memerintahkan manusia untuk ...", ["Bekerja dan beramal", "Bermalas-malasan", "Mengejek orang lain", "Mengabaikan tugas"], 0, "Ayat tersebut memerintahkan untuk beramal dan bekerja."],
+["Sikap amanah ditunjukkan dengan ...", ["Menjaga kepercayaan", "Mengingkari janji", "Menyalahgunakan titipan", "Menyembunyikan kesalahan"], 0, "Amanah berarti dapat dipercaya."],
+["Syu'abul iman artinya ...", ["Cabang-cabang iman", "Rukun jual beli", "Jenis puasa", "Nama kitab"], 0, "Syu'abul iman berarti cabang-cabang iman."],
+["Contoh cabang iman melalui hati adalah ...", ["Ikhlas", "Menyapu jalan", "Membaca dengan suara", "Membantu mengangkat barang"], 0, "Ikhlas merupakan amalan hati."],
+["Contoh cabang iman melalui lisan adalah ...", ["Berkata baik", "Membantu tetangga", "Menyingkirkan batu", "Menjaga kebersihan"], 0, "Berkata baik merupakan amalan lisan."],
+["Contoh cabang iman melalui perbuatan adalah ...", ["Menolong orang lain", "Berniat dalam hati", "Mengingat Allah saja", "Berharap dalam hati"], 0, "Menolong dilakukan melalui tindakan."],
+["Menepati janji mencerminkan sifat ...", ["Amanah", "Sombong", "Dengki", "Boros"], 0, "Menepati janji menunjukkan dapat dipercaya."],
+["Bersikap jujur berarti ...", ["Berkata sesuai kenyataan", "Mengubah fakta", "Menutupi kebenaran", "Menyalahkan orang lain"], 0, "Jujur berarti sesuai kenyataan."],
+["Tawakal dilakukan setelah ...", ["Berusaha maksimal", "Menolak berusaha", "Menunggu tanpa tindakan", "Menyalahkan keadaan"], 0, "Tawakal disertai ikhtiar terlebih dahulu."],
+["Ikhtiar berarti ...", ["Berusaha dengan sungguh-sungguh", "Menyerah sebelum mencoba", "Mengandalkan orang lain", "Menghindari kewajiban"], 0, "Ikhtiar adalah usaha untuk mencapai tujuan."],
+["Riya adalah melakukan kebaikan demi ...", ["Mendapat pujian manusia", "Mengharap ridha Allah", "Membantu sesama", "Menjalankan kewajiban"], 0, "Riya berarti pamer agar dipuji."],
+["Takabur berarti ...", ["Sombong", "Rendah hati", "Pemaaf", "Sabar"], 0, "Takabur adalah merasa diri lebih tinggi."],
+["Hasad adalah ...", ["Iri terhadap nikmat orang lain", "Senang melihat teman berhasil", "Bersyukur", "Menjaga amanah"], 0, "Hasad adalah dengki terhadap nikmat orang lain."],
+["Sikap syukur dapat dilakukan dengan ...", ["Menggunakan nikmat untuk kebaikan", "Mengeluh terus-menerus", "Menyia-nyiakan kesempatan", "Membandingkan diri"], 0, "Syukur diwujudkan melalui hati, lisan, dan tindakan."],
+["Berlomba dalam kebaikan tidak boleh disertai ...", ["Kecurangan", "Kejujuran", "Kerja sama", "Keikhlasan"], 0, "Kecurangan bertentangan dengan nilai kebaikan."],
+["Saat teman berbeda pendapat, sikap tepat adalah ...", ["Menghargai dan berdiskusi", "Memaksakan kehendak", "Mengejek", "Memutus pertemanan"], 0, "Perbedaan disikapi dengan saling menghormati."],
+["Disiplin dalam belajar merupakan contoh ...", ["Etos kerja", "Hasad", "Riya", "Takabur"], 0, "Disiplin menunjukkan tanggung jawab dan etos kerja."],
+["Bekerja secara halal berarti ...", ["Mengikuti aturan agama", "Menghalalkan segala cara", "Menipu pelanggan", "Mengambil hak orang"], 0, "Pekerjaan halal dilakukan dengan cara yang dibenarkan."],
+["Tujuan bekerja bagi seorang muslim antara lain ...", ["Mencari rezeki halal dan memberi manfaat", "Mendapat pujian saja", "Mengalahkan semua orang", "Menghindari ibadah"], 0, "Bekerja dapat menjadi ibadah jika niat dan caranya benar."],
+["Jika melakukan kesalahan, sikap bertanggung jawab adalah ...", ["Mengakui dan memperbaiki", "Menyalahkan teman", "Menyembunyikan bukti", "Mengulanginya"], 0, "Tanggung jawab dimulai dengan mengakui dan memperbaiki."],
+["Menjaga kebersihan lingkungan termasuk ...", ["Perbuatan baik", "Perbuatan sia-sia", "Sikap takabur", "Sikap riya"], 0, "Menjaga kebersihan bermanfaat bagi banyak orang."],
+["Sabar ketika menghadapi kesulitan berarti ...", ["Tetap berusaha dan tidak mudah putus asa", "Berhenti mencoba", "Melampiaskan marah", "Menyalahkan semua orang"], 0, "Sabar mendorong keteguhan dalam kebaikan."],
+["Toleransi dalam pergaulan berarti ...", ["Menghormati perbedaan", "Memaksa semua sama", "Merendahkan keyakinan", "Menghindari semua orang"], 0, "Toleransi berarti menghargai perbedaan."],
+["Amal saleh sebaiknya dilakukan dengan niat ...", ["Ikhlas", "Pamer", "Dengki", "Sombong"], 0, "Ikhlas berarti melakukan kebaikan karena Allah."]
+],
+info:[
+["Sistem bilangan biner menggunakan basis ...",["2","8","10","16"],0,"Biner hanya menggunakan digit 0 dan 1."],
+["Digit yang boleh digunakan dalam bilangan oktal adalah ...",["0 sampai 7","0 sampai 8","1 sampai 9","0 dan 1 saja"],0,"Oktal berbasis 8, sehingga digitnya 0–7."],
+["Sistem bilangan desimal menggunakan basis ...",["2","8","10","16"],2,"Desimal menggunakan sepuluh digit, yaitu 0–9."],
+["Dalam heksadesimal, huruf A bernilai ...",["8","9","10","11"],2,"A dalam heksadesimal mewakili nilai desimal 10."],
+["Bilangan biner 1010₂ sama dengan desimal ...",["8","9","10","12"],2,"(1×8)+(0×4)+(1×2)+(0×1)=10."],
+["Desimal 15 jika ditulis dalam biner adalah ...",["1010","1100","1111","1001"],2,"15 = 8+4+2+1, sehingga biner 1111."],
+["Desimal 8 dalam oktal adalah ...",["8","10","11","16"],1,"Dalam oktal, 8 desimal ditulis 10."],
+["Desimal 255 dalam heksadesimal adalah ...",["EF","F0","FF","AA"],2,"255 = 15×16+15, yaitu FF."],
+["ASCII standar menggunakan ...",["7 bit","2 bit","4 bit","16 bit"],0,"ASCII standar 7 bit memiliki 128 kode."],
+["Kode ASCII desimal untuk huruf kapital A adalah ...",["48","65","97","32"],1,"Huruf kapital A memiliki kode ASCII desimal 65."],
+["Kode ASCII desimal untuk karakter angka '0' adalah ...",["0","32","48","65"],2,"Karakter '0' memiliki kode ASCII 48."],
+["Fungsi IF pada Excel digunakan untuk ...",["Menguji kondisi","Menjumlahkan angka","Mencari nilai terbesar","Mengurutkan data"],0,"IF menguji kondisi dan memberikan hasil jika benar atau salah."],
+["Rumus untuk menampilkan Lulus jika B2≥75 dan Remedial jika tidak adalah ...",['=IF(B2>=75;"Lulus";"Remedial")','=SUM(B2>=75)','=MAX(B2;"Lulus")','=MIN(B2;"Remedial")'],0,"IF memiliki kondisi, hasil jika benar, dan hasil jika salah."],
+["Fungsi Excel untuk mencari nilai terbesar adalah ...",["MIN","MAX","AVERAGE","SUM"],1,"MAX mencari nilai paling besar."],
+["Fungsi untuk mencari nilai terkecil, rata-rata, dan total secara berurutan adalah ...",["MAX, MIN, SUM","MIN, AVERAGE, SUM","SUM, MAX, MIN","AVERAGE, SUM, MAX"],1,"MIN mencari terkecil, AVERAGE rata-rata, dan SUM total."],
+["Software adalah ...", ["Komponen fisik komputer", "Program atau instruksi komputer", "Kabel penghubung", "Perangkat masukan"], 1, "Software merupakan program atau instruksi yang dijalankan komputer."],
+["Contoh sistem operasi adalah ...", ["Microsoft Word", "Windows", "Keyboard", "Monitor"], 1, "Windows adalah sistem operasi yang mengelola perangkat komputer."],
+["Hardware adalah ...", ["Program aplikasi", "Perangkat keras yang memiliki bentuk fisik", "Data di internet", "Sistem bilangan"], 1, "Hardware merupakan bagian komputer yang dapat dilihat dan disentuh."],
+["Perangkat yang berfungsi sebagai pusat pemrosesan instruksi adalah ...", ["CPU", "Monitor", "Printer", "Mouse"], 0, "CPU/prosesor menjalankan instruksi dan mengolah data."],
+["Nilai desimal dari biner 101 adalah ...", ["4", "5", "6", "7"], 1, "101₂ = 1×4 + 0×2 + 1×1 = 5."],
+["Nilai desimal dari biner 1111 adalah ...", ["13", "14", "15", "16"], 2, "1111₂ = 8+4+2+1 = 15."],
+["Bilangan desimal 8 dalam biner adalah ...", ["1000", "1010", "1100", "1111"], 0, "8 desimal sama dengan 1000 biner."],
+["Bilangan desimal 10 dalam biner adalah ...", ["1001", "1010", "1100", "1110"], 1, "10 = 8 + 2, sehingga 1010₂."],
+["RAM berfungsi untuk ...", ["Menyimpan data sementara saat program berjalan", "Mencetak dokumen", "Menampilkan gambar", "Memindai kertas"], 0, "RAM menyimpan data sementara yang sedang digunakan komputer."],
+["Perangkat input yang digunakan untuk mengetik adalah ...", ["Monitor", "Keyboard", "Speaker", "Proyektor"], 1, "Keyboard digunakan untuk memasukkan teks dan perintah."],
+["Contoh perangkat output adalah ...", ["Mouse", "Scanner", "Monitor", "Keyboard"], 2, "Monitor menampilkan hasil pengolahan komputer."],
+["Ekstensi file dokumen Word modern adalah ...", [".docx", ".xlsx", ".mp3", ".png"], 0, "Dokumen Microsoft Word modern umumnya menggunakan ekstensi .docx."],
+["Fitur Bold pada Word digunakan untuk ...", ["Memiringkan teks", "Menebalkan teks", "Menggarisbawahi teks", "Menghapus teks"], 1, "Bold berfungsi menebalkan teks."],
+["Perintah untuk mengatur teks rata tengah di Word disebut ...", ["Align Left", "Center", "Justify", "Align Right"], 1, "Center membuat teks berada di tengah."],
+["Pada Excel, pertemuan baris dan kolom disebut ...", ["Worksheet", "Workbook", "Cell", "Folder"], 2, "Cell atau sel adalah pertemuan satu baris dan satu kolom."],
+["ASCII digunakan untuk merepresentasikan ...", ["Karakter teks", "Kecepatan internet", "Ukuran layar", "Alamat rumah"], 0, "ASCII mengodekan huruf, angka, dan simbol."],
+["Ekstensi file workbook Excel modern adalah ...", [".xlsx", ".docx", ".jpg", ".mp4"], 0, "File workbook Excel modern umumnya berekstensi .xlsx."],
+["Fungsi SUM pada Excel digunakan untuk ...", ["Menjumlahkan data", "Mencari nilai terkecil", "Menghitung rata-rata", "Menguji kondisi"], 0, "SUM menjumlahkan nilai dalam rentang."],
+["Fungsi AVERAGE digunakan untuk ...", ["Nilai maksimum", "Rata-rata", "Jumlah data", "Nilai minimum"], 1, "AVERAGE menghitung nilai rata-rata."],
+["Shortcut Ctrl + C digunakan untuk ...", ["Menempelkan", "Menyalin", "Memotong", "Mencetak"], 1, "Ctrl + C adalah shortcut Copy atau menyalin."],
+["Shortcut Ctrl + V digunakan untuk ...", ["Menyimpan", "Membatalkan", "Menempelkan", "Mencari"], 2, "Ctrl + V adalah shortcut Paste atau menempelkan."],
+["Shortcut Ctrl + S digunakan untuk ...", ["Menyimpan file", "Mencetak file", "Menutup aplikasi", "Memilih semua"], 0, "Ctrl + S menjalankan perintah Save atau simpan."],
+["Shortcut Ctrl + Z digunakan untuk ...", ["Mengulang tindakan", "Membatalkan tindakan terakhir", "Membuka file", "Mencetak dokumen"], 1, "Ctrl + Z adalah Undo atau membatalkan tindakan terakhir."],
+["Rumus Excel biasanya diawali tanda ...", ["#", "=", "@", "&"], 1, "Rumus Excel diawali tanda sama dengan."],
+["Pertemuan baris dan kolom pada spreadsheet disebut ...", ["Sel", "Sheet", "Workbook", "Range"], 0, "Sel adalah perpotongan baris dan kolom."],
+["Kumpulan beberapa sel disebut ...", ["Range", "Folder", "Browser", "Slide"], 0, "Range merupakan kumpulan sel."],
+["Folder digunakan untuk ...", ["Mengelompokkan file", "Menjalankan CPU", "Mengubah resolusi", "Menghitung rata-rata"], 0, "Folder membantu mengelompokkan dan mengatur file."],
+["Ekstensi .pdf biasanya digunakan untuk ...", ["File audio", "Dokumen dengan tata letak tetap", "File program mentah", "Folder"], 1, "PDF umum digunakan untuk membagikan dokumen dengan tata letak konsisten."],
+["Perangkat lunak pengolah angka contohnya ...", ["Microsoft Excel", "Paint", "Notepad", "VLC"], 0, "Excel merupakan aplikasi spreadsheet."],
+["Shortcut Alt + Tab pada desktop digunakan untuk ...", ["Berpindah antarjendela aplikasi", "Menghapus folder", "Menyimpan dokumen", "Membuat tabel"], 0, "Alt + Tab berpindah dari satu jendela aplikasi ke jendela lain."],
+["Brainware dalam sistem komputer berarti ...", ["Perangkat keras", "Perangkat lunak", "Manusia/pengguna komputer", "Media penyimpanan"], 2, "Brainware adalah orang yang menggunakan atau mengelola sistem komputer."],
+["Tindakan membuat salinan data untuk menghindari kehilangan disebut ...", ["Rename", "Backup", "Delete", "Format"], 1, "Backup adalah salinan cadangan data."],
+["Perintah Rename pada file manager berfungsi untuk ...", ["Mengganti nama file", "Menghapus file", "Mencetak file", "Mengirim email"], 0, "Rename digunakan untuk mengubah nama file atau folder."],
+["Shortcut Ctrl + A biasanya digunakan untuk ...", ["Membuka file", "Memilih semua", "Menyimpan", "Mencari teks"], 1, "Ctrl + A adalah Select All atau memilih semua."],
+["Ekstensi file workbook Excel modern adalah ...", [".xlsx", ".mp3", ".jpg", ".html"], 0, "Format workbook Excel modern adalah XLSX."]
+],
+mtk:[
+["Nilai 2³ adalah ...",["6","8","9","12"],1,"2³ = 2×2×2 = 8."],
+["Hasil 5² × 5³ adalah ...",["5⁶","5⁵","5¹","5⁻¹"],1,"Jika basis sama dikalikan, pangkat dijumlahkan: 2+3=5."],
+["Nilai 3⁰ adalah ...",["0","1","3","9"],1,"Bilangan bukan nol berpangkat nol bernilai 1."],
+["Jika x+y=7 dan x−y=1, nilai x adalah ...",["2","3","4","5"],2,"Jumlahkan persamaan: 2x=8, sehingga x=4."],
+["SPLDV adalah sistem persamaan linear dengan ...",["Satu variabel","Dua variabel","Tiga variabel","Empat variabel"],1,"SPLDV memiliki dua variabel."],
+["Metode SPLDV dengan menghilangkan satu variabel disebut ...",["Eliminasi","Substitusi","Faktorisasi","Refleksi"],0,"Eliminasi menghilangkan salah satu variabel."],
+["SPLTV memiliki ...",["Satu persamaan dan satu variabel","Dua variabel","Tiga persamaan dengan tiga variabel","Empat variabel"],2,"SPLTV merupakan sistem tiga persamaan linear dengan tiga variabel."],
+["Metode yang dapat digunakan menyelesaikan SPLTV adalah ...",["Eliminasi dan substitusi","Rotasi dan translasi","Turunan saja","Integral saja"],0,"Eliminasi dan substitusi umum digunakan pada SPLTV."],
+["Tanda yang termasuk pertidaksamaan adalah ...",["=","+","≤", "×"],2,"Simbol ≤ berarti kurang dari atau sama dengan."],
+["Daerah penyelesaian x≥0 dan y≥0 berada di ...",["Kuadran I","Kuadran II","Kuadran III","Kuadran IV"],0,"Kedua koordinat tidak negatif, sehingga berada di kuadran I termasuk sumbunya."],
+["Barisan 4, 7, 10, 13, ... memiliki beda ...",["2","3","4","7"],1,"Selisih suku berurutan adalah 3."],
+["Suku ke-5 barisan aritmetika dengan a=2 dan b=3 adalah ...",["11","12","14","15"],2,"U₅=a+(5−1)b=2+12=14."],
+["Barisan 3, 6, 12, 24, ... memiliki rasio ...",["2","3","4","6"],0,"Setiap suku dikalikan 2."],
+["Jumlah deret 2+4+6+8 adalah ...",["18","20","22","24"],1,"Jumlah keempat suku adalah 20."],
+["Perbedaan barisan dan deret yang tepat adalah ...",["Barisan daftar suku, deret penjumlahan suku","Keduanya selalu sama","Deret adalah daftar tanpa pola","Barisan selalu berupa perkalian"],0,"Barisan adalah susunan suku, sedangkan deret adalah jumlah suku-sukunya."],
+["Nilai 3² adalah ...", ["6", "9", "12", "15"], 1, "3² = 3×3 = 9."],
+["Nilai 2⁰ adalah ...", ["0", "1", "2", "-2"], 1, "Bilangan bukan nol berpangkat nol bernilai 1."],
+["Nilai 5¹ adalah ...", ["0", "1", "5", "25"], 2, "Pangkat satu menghasilkan bilangan itu sendiri."],
+["Hasil 2³ × 2² adalah ...", ["2⁵", "2⁶", "2¹", "2"], 0, "Basis sama dikalikan: pangkat dijumlahkan."],
+["Hasil 7⁵ ÷ 7² adalah ...", ["7⁷", "7³", "7¹⁰", "7²"], 1, "Pembagian basis sama: pangkat dikurangkan."],
+["Bentuk sederhana (3²)³ adalah ...", ["3⁵", "3⁶", "3⁹", "3"], 1, "Pangkat dipangkatkan: pangkat dikalikan."],
+["Nilai 10⁻¹ adalah ...", ["10", "1", "0,1", "-10"], 2, "10⁻¹ = 1/10 = 0,1."],
+["Jika 2ˣ = 16, nilai x adalah ...", ["2", "3", "4", "5"], 2, "16 = 2⁴, jadi x=4."],
+["Bentuk 1/5² sama dengan ...", ["5²", "5⁻²", "5⁻¹", "5³"], 1, "Pangkat negatif menyatakan kebalikan."],
+["Hasil 4² + 2³ adalah ...", ["20", "24", "32", "16"], 0, "16 + 8 = 24."],
+["Pada SPLDV, terdapat ...", ["Satu variabel", "Dua variabel", "Tiga variabel", "Empat variabel"], 1, "SPLDV adalah sistem persamaan linear dua variabel."],
+["Bentuk umum persamaan linear dua variabel adalah ...", ["ax+by=c", "ax²+b=0", "x³=y", "ab=c²"], 0, "Bentuk umumnya ax+by=c."],
+["Metode eliminasi dilakukan dengan ...", ["Menghilangkan satu variabel", "Menggambar lingkaran", "Mengalikan semua variabel", "Menghapus persamaan"], 0, "Eliminasi menghilangkan variabel untuk memperoleh variabel lain."],
+["Metode substitusi berarti ...", ["Mengganti variabel dengan bentuk setara", "Menjumlahkan angka acak", "Membagi grafik", "Menghapus koefisien"], 0, "Substitusi memasukkan bentuk satu variabel ke persamaan lain."],
+["Jika x+y=7 dan x=3, maka y= ...", ["2", "3", "4", "5"], 2, "y = 7−3 = 4."],
+["Jika 2x=10, nilai x adalah ...", ["2", "5", "8", "12"], 1, "x = 10/2 = 5."],
+["SPLTV memiliki ...", ["Satu persamaan", "Dua variabel", "Tiga variabel", "Empat variabel"], 2, "SPLTV adalah sistem linear tiga variabel."],
+["Variabel yang umum digunakan pada SPLTV adalah ...", ["x, y, z", "a saja", "p dan q", "m, n, o, p"], 0, "SPLTV biasanya menggunakan x, y, dan z."],
+["Himpunan penyelesaian SPLDV dapat ditafsirkan sebagai ...", ["Titik potong dua garis", "Luas lingkaran", "Panjang sisi", "Gradien saja"], 0, "Penyelesaian memenuhi kedua persamaan dan menjadi titik potong garis."],
+["SPtL merupakan singkatan dari ...", ["Sistem Pertidaksamaan Linear", "Sistem Persamaan Tiga Lingkaran", "Susunan Pola Teratur", "Satuan Perbandingan Linear"], 0, "SPtL adalah sistem pertidaksamaan linear."],
+["Tanda < berarti ...", ["Lebih kecil dari", "Lebih besar dari", "Sama dengan", "Tidak sama dengan"], 0, "Simbol < berarti lebih kecil."],
+["Tanda ≥ berarti ...", ["Lebih kecil", "Lebih besar atau sama dengan", "Sama sekali berbeda", "Kurang dari"], 1, "≥ berarti lebih besar atau sama dengan."],
+["Garis batas pertidaksamaan dengan tanda ≤ digambar ...", ["Putus-putus", "Penuh", "Melengkung", "Tidak digambar"], 1, "Garis penuh digunakan karena titik pada garis termasuk solusi."],
+["Barisan bilangan adalah ...", ["Susunan bilangan menurut pola tertentu", "Kumpulan huruf acak", "Hasil perkalian saja", "Daftar nama"], 0, "Barisan memiliki urutan dan pola."],
+["Barisan 2, 4, 6, 8, ... memiliki beda ...", ["1", "2", "3", "4"], 1, "Setiap suku bertambah 2."],
+["Rumus suku ke-n barisan aritmetika adalah ...", ["Un=a+(n−1)b", "Un=a×rⁿ", "Un=n²", "Un=a/b"], 0, "Barisan aritmetika memakai beda tetap b."],
+["Barisan geometri memiliki ...", ["Beda tetap", "Rasio tetap", "Jumlah tetap", "Selisih acak"], 1, "Barisan geometri memiliki rasio antarsuku yang tetap."],
+["Rasio barisan 3, 6, 12, 24, ... adalah ...", ["2", "3", "4", "6"], 0, "Setiap suku dikali 2."],
+["Suku ke-5 barisan 2, 4, 6, 8, ... adalah ...", ["8", "9", "10", "12"], 2, "Pola bertambah 2, sehingga suku kelima 10."],
+["Deret adalah ...", ["Penjumlahan suku-suku barisan", "Pengurangan dua variabel", "Perkalian matriks", "Daftar bilangan prima"], 0, "Deret merupakan hasil penjumlahan suku barisan."],
+["Jumlah 1+2+3+4 adalah ...", ["8", "9", "10", "11"], 2, "1+2+3+4 = 10."],
+["Rumus jumlah n suku pertama deret aritmetika adalah ...", ["Sn=n/2( a+Un )", "Sn=a×rⁿ", "Sn=n²+a", "Sn=a−b"], 0, "Rumus deret aritmetika adalah n/2 kali jumlah suku pertama dan terakhir."],
+["Jumlah deret geometri tak hingga dengan |r|<1 dapat dihitung dengan ...", ["a/(1−r)", "a×r", "a+r", "n/2(a+Un)"], 0, "Rumus jumlah tak hingga adalah a/(1−r)."],
+["Jika barisan geometri dimulai 5 dengan rasio 2, suku ketiga adalah ...", ["10", "15", "20", "25"], 2, "5, 10, 20; suku ketiga 20."],
+["Beda barisan 10, 7, 4, 1, ... adalah ...", ["3", "−3", "4", "−4"], 1, "Setiap suku berkurang 3."]
+]
+,eng:[["The purpose of self-introduction is to ...", ["Describe an animal", "Introduce yourself to other people", "Tell a fairy tale", "Explain a process"], 1, "Self-introduction is used to tell other people about yourself."], ["Which expression is used to greet someone in the morning?", ["Good night", "Good morning", "Good bye", "See you"], 1, "Good morning is a morning greeting."], ["“My name is Dika.” means ...", ["Nama saya Dika", "Umur saya Dika", "Saya tinggal di Dika", "Hobi saya Dika"], 0, "My name is means nama saya."], ["Which sentence tells someone's hobby?", ["I am fifteen years old.", "I live in Jakarta.", "My hobby is swimming.", "I study at school."], 2, "My hobby is swimming tells an interest or hobby."], ["A suitable closing for an introduction is ...", ["Nice to meet you", "Once upon a time", "I am sleeping", "At the table"], 0, "Nice to meet you is a polite closing."], ["The main purpose of narrative text is to ...", ["Give measurements", "Entertain readers", "List ingredients", "Describe a machine"], 1, "Narrative text generally tells a story to entertain readers."], ["The first generic structure of narrative text is ...", ["Resolution", "Complication", "Orientation", "Coda"], 2, "Orientation introduces characters and setting."], ["The part where a problem appears is called ...", ["Complication", "Identification", "Description", "Closing"], 0, "Complication contains the conflict or problem."], ["The solution to the problem is found in the ...", ["Orientation", "Resolution", "Title", "Greeting"], 1, "Resolution explains how the conflict is solved."], ["Narrative texts commonly use ...", ["Simple Past Tense", "Simple Future only", "Present Perfect only", "Imperative only"], 0, "Stories about completed events commonly use past forms."], ["Which one is a time connective in a story?", ["Beautiful", "Finally", "Tall", "Blue"], 1, "Finally indicates the last event or ending."], ["The word “went” is the past form of ...", ["Want", "Go", "Get", "Give"], 1, "Go is an irregular verb; its past form is went."], ["A fable is a story that often features ...", ["Only machines", "Animals as characters", "Weather reports", "Scientific tables"], 1, "Fables commonly use animal characters and a moral lesson."], ["A moral value is ...", ["The lesson of a story", "The name of the author", "The place of a story", "The number of pages"], 0, "Moral value is the lesson readers can learn."], ["In a story, “Once upon a time” usually introduces ...", ["A recipe", "A past or imaginary story", "A timetable", "A school rule"], 1, "It is a common opening phrase for a tale."], ["The purpose of descriptive text is to ...", ["Describe a particular person, place, animal, or thing", "Report yesterday's news", "Give commands", "Tell how to make food"], 0, "Descriptive text describes a specific object."], ["The generic structure of descriptive text is ...", ["Orientation and complication", "Identification and description", "Goal and materials", "Thesis and arguments"], 1, "Identification introduces the object; description gives details."], ["Which tense is commonly used in descriptive text?", ["Simple Present", "Simple Past only", "Past Perfect", "Future Perfect"], 0, "Descriptions of characteristics generally use Simple Present."], ["Which word is an adjective?", ["Beautiful", "Quickly", "Run", "Yesterday"], 0, "Beautiful describes a noun."], ["Choose the correct sentence.", ["My school are big.", "My school is big.", "My school am big.", "My school be big."], 1, "School is singular, so use is."], ["“It has a long tail.” describes the animal's ...", ["Color only", "Physical feature", "Age of owner", "Daily schedule"], 1, "A long tail is a physical characteristic."], ["Direct speech: She said, “I am happy.” Reported speech is ...", ["She said that she is happy yesterday.", "She said that she was happy.", "She says that I was happy.", "She said that happy."], 1, "Am changes to was in reported speech after said."], ["Direct: He said, “I like coffee.” Reported: He said that he ... coffee.", ["likes", "liked", "liking", "like"], 1, "Simple Present usually shifts to Simple Past."], ["“I will come,” she said. becomes ...", ["She said that she would come.", "She said that she will came.", "She said that she comes.", "She said that she coming."], 0, "Will commonly changes to would."], ["“Are you tired?” he asked me. becomes ...", ["He asked me are I tired.", "He asked me if I was tired.", "He said me tired.", "He asked if was I tired."], 1, "Yes/no questions use if or whether and statement word order."], ["“Where do you live?” she asked. becomes ...", ["She asked where did I live.", "She asked where I lived.", "She asked where do I lived.", "She asked where I live yesterday."], 1, "Wh-questions keep the question word but use statement order."], ["“Close the window,” the teacher said. becomes ...", ["The teacher told us close the window.", "The teacher told us to close the window.", "The teacher said us closing the window.", "The teacher told to us closed window."], 1, "Commands use told + object + to + base verb."], ["“Don't be late,” Mom said. becomes ...", ["Mom told me not to be late.", "Mom told me don't late.", "Mom said me not late.", "Mom asked not late me."], 0, "Negative commands use told + object + not to + verb."], ["In reported speech, “tomorrow” often changes to ...", ["Yesterday", "The next day", "Last day", "That morning"], 1, "Tomorrow commonly changes to the next day."], ["In reported speech, “now” often changes to ...", ["Then", "Tomorrow", "Last week", "There"], 0, "Now commonly changes to then."], ["Which adjective order is correct?", ["A red beautiful dress", "A beautiful red dress", "A dress beautiful red", "A red dress beautiful"], 1, "Opinion usually comes before color."], ["In adjective order, “small” refers to ...", ["Opinion", "Size", "Color", "Material"], 1, "Small describes size."], ["Which phrase has a natural adjective order?", ["A wooden old table", "An old wooden table", "A table wooden old", "A wooden table old"], 1, "Age generally comes before material."], ["Which word is an adjective of color?", ["Round", "Japanese", "Blue", "Plastic"], 2, "Blue is a color adjective."], ["Choose the correct Simple Present sentence.", ["She go to school.", "She goes to school.", "She going to school.", "She gone to school."], 1, "He, she, and it take verb-s/es in positive Simple Present."], ["Choose the correct negative Simple Present sentence.", ["He do not play.", "He does not plays.", "He does not play.", "He not play."], 2, "After does not, use the base verb."], ["Choose the correct Simple Past sentence.", ["They visit Bali yesterday.", "They visited Bali yesterday.", "They visits Bali yesterday.", "They visiting Bali yesterday."], 1, "A completed past event uses V2; visit becomes visited."], ["The past form of “eat” is ...", ["Eated", "Ate", "Eats", "Eating"], 1, "Eat is irregular; its past form is ate."], ["Choose the correct Simple Past question.", ["Did you went home?", "Do you went home?", "Did you go home?", "Were you go home?"], 2, "After did, use the base verb go."], ["Choose the correct Simple Future sentence.", ["I will study tonight.", "I will studied tonight.", "I studies tomorrow.", "I am study tonight."], 0, "Will is followed by the base verb."], ["The negative form of “She will come” is ...", ["She not will come.", "She will not come.", "She does not will come.", "She will not came."], 1, "Will not is the negative form; come stays V1."], ["Which is a subject pronoun?", ["Me", "Him", "They", "Us"], 2, "They is a subject pronoun."], ["Choose the correct object pronoun: “I know Rina. I know ...”", ["she", "her", "hers", "he"], 1, "Her is the object form of she."], ["The possessive adjective for “we” is ...", ["ours", "our", "us", "we"], 1, "Our comes before a noun, as in our class."], ["“This book belongs to me. It is ...”", ["my", "mine", "me", "I"], 1, "Mine is a possessive pronoun that stands alone."], ["Choose the correct preposition: The book is ... the table.", ["in", "on", "at", "between"], 1, "On is used for something on a surface."], ["Choose the correct preposition: I wake up ... 5 a.m.", ["in", "on", "at", "from"], 2, "At is used for a specific time."], ["Choose the correct preposition: My birthday is ... Monday.", ["at", "in", "on", "under"], 2, "On is used for days and dates."], ["Choose the correct preposition: She lives ... Indonesia.", ["at", "on", "in", "under"], 2, "In is used with countries and larger areas."], ["Which sentence describes a daily routine?", ["I visited Bali last year.", "I usually brush my teeth every morning.", "I will travel next month.", "The cat is sleeping now."], 1, "A repeated habit is a daily routine and uses Simple Present."], ["Where is the correct position for “usually”?", ["I usually go to school by bus.", "I go usually to school by bus.", "Usually I am go school.", "I go to usually school."], 0, "Adverbs of frequency usually come before the main verb."]],
+ipas:[
+["Salah satu ciri makhluk hidup adalah ...", ["Berkarat", "Bernapas", "Membeku", "Menguap"], 1, "Bernapas merupakan salah satu ciri makhluk hidup."],
+["Kemampuan makhluk hidup menanggapi perubahan lingkungan disebut ...", ["Adaptasi", "Peka terhadap rangsangan", "Ekskresi", "Reproduksi"], 1, "Peka terhadap rangsangan berarti dapat merespons perubahan di sekitarnya."],
+["Proses tumbuhan membuat makanan dengan bantuan cahaya disebut ...", ["Respirasi", "Fotosintesis", "Ekskresi", "Fermentasi"], 1, "Fotosintesis menggunakan energi cahaya untuk membuat makanan."],
+["Yang termasuk komponen biotik adalah ...", ["Air", "Tanah", "Jamur", "Cahaya matahari"], 2, "Jamur merupakan makhluk hidup sehingga termasuk biotik."],
+["Yang termasuk komponen abiotik adalah ...", ["Rumput", "Burung", "Bakteri", "Suhu"], 3, "Suhu merupakan faktor tak hidup dalam lingkungan."],
+["Hubungan lebah dan bunga termasuk simbiosis ...", ["Parasitisme", "Mutualisme", "Komensalisme", "Kompetisi"], 1, "Lebah memperoleh nektar dan bunga terbantu penyerbukannya."],
+["Benalu yang mengambil nutrisi dari pohon merupakan contoh ...", ["Mutualisme", "Komensalisme", "Parasitisme", "Predasi"], 2, "Benalu diuntungkan sedangkan pohon dirugikan."],
+["Organisme yang dapat membuat makanan sendiri dalam rantai makanan disebut ...", ["Konsumen", "Produsen", "Pengurai", "Predator"], 1, "Tumbuhan hijau umumnya berperan sebagai produsen."],
+["Organisme pengurai contohnya ...", ["Elang dan ular", "Jamur dan bakteri", "Rumput dan padi", "Kambing dan sapi"], 1, "Jamur dan bakteri menguraikan sisa organisme."],
+["Contoh pencemaran udara adalah ...", ["Asap kendaraan", "Air jernih", "Tanah subur", "Suara burung"], 0, "Asap kendaraan dapat menurunkan kualitas udara."],
+["Materi adalah sesuatu yang ...", ["Hanya menghasilkan cahaya", "Memiliki massa dan menempati ruang", "Selalu berbentuk padat", "Tidak memiliki volume"], 1, "Materi memiliki massa dan menempati ruang."],
+["Wujud zat yang bentuk dan volumenya tetap adalah ...", ["Gas", "Cair", "Padat", "Uap"], 2, "Zat padat memiliki bentuk dan volume tetap."],
+["Air garam yang tercampur merata merupakan campuran ...", ["Heterogen", "Homogen", "Unsur", "Senyawa murni"], 1, "Campuran homogen memiliki komposisi yang merata."],
+["Contoh unsur adalah ...", ["Air (H₂O)", "Garam dapur (NaCl)", "Besi (Fe)", "Karbon dioksida (CO₂)"], 2, "Besi (Fe) adalah unsur kimia."],
+["Sifat yang dapat diamati tanpa menghasilkan zat baru disebut sifat ...", ["Kimia", "Fisika", "Biologi", "Mekanik"], 1, "Warna, massa, dan volume merupakan sifat fisika."],
+["Alat untuk mengukur massa adalah ...", ["Termometer", "Neraca", "Penggaris", "Stopwatch"], 1, "Neraca digunakan untuk mengukur massa."],
+["Rumus massa jenis adalah ...", ["ρ = V/m", "ρ = m/V", "ρ = m×V", "ρ = F×s"], 1, "Massa jenis adalah massa dibagi volume."],
+["Massa benda 60 g dan volumenya 20 cm³. Massa jenisnya ...", ["2 g/cm³", "3 g/cm³", "4 g/cm³", "5 g/cm³"], 1, "ρ = 60/20 = 3 g/cm³."],
+["Perubahan es menjadi air disebut ...", ["Membeku", "Mencair", "Mengembun", "Menyublim"], 1, "Mencair adalah perubahan padat menjadi cair."],
+["Peristiwa besi berkarat termasuk perubahan ...", ["Fisika", "Kimia", "Wujud", "Bentuk saja"], 1, "Karat merupakan zat baru hasil reaksi kimia."],
+["Perubahan dari gas menjadi cair disebut ...", ["Menguap", "Mencair", "Mengembun", "Menyublim"], 2, "Mengembun adalah perubahan gas menjadi cair."],
+["Contoh bahan B3 yang bersifat beracun adalah ...", ["Merkuri", "Air bersih", "Garam", "Gula"], 0, "Merkuri merupakan logam berat yang berbahaya bagi kesehatan."],
+["Simbol korosif menunjukkan bahan yang dapat ...", ["Membuat benda melayang", "Merusak jaringan atau permukaan bahan", "Menjadi makanan", "Menghasilkan oksigen"], 1, "Bahan korosif dapat merusak kulit dan material tertentu."],
+["Energi adalah kemampuan untuk ...", ["Menempati ruang", "Melakukan usaha atau menyebabkan perubahan", "Memiliki warna", "Mengukur suhu"], 1, "Energi memungkinkan usaha atau perubahan terjadi."],
+["Energi yang dimiliki benda karena gerakannya adalah ...", ["Potensial", "Kinetik", "Kimia", "Nuklir"], 1, "Energi kinetik berkaitan dengan gerak benda."],
+["Rumus energi kinetik adalah ...", ["Ek = mgh", "Ek = ½mv²", "Ek = F×s", "Ek = m/V"], 1, "Energi kinetik dihitung dengan setengah massa kali kuadrat kecepatan."],
+["Rumus energi potensial gravitasi adalah ...", ["Ep = mgh", "Ep = ½mv²", "Ep = V/m", "Ep = F/s"], 0, "Energi potensial gravitasi bergantung pada massa, gravitasi, dan tinggi."],
+["Benda bermassa 2 kg berada pada ketinggian 3 m. Jika g=10 m/s², Ep-nya ...", ["6 J", "30 J", "60 J", "90 J"], 2, "Ep = 2×10×3 = 60 J."],
+["Usaha jika gaya 10 N memindahkan benda 4 m searah gaya adalah ...", ["14 J", "20 J", "40 J", "80 J"], 2, "W = F×s = 10×4 = 40 J."],
+["Satuan energi dan usaha dalam SI adalah ...", ["Newton", "Joule", "Watt", "Meter"], 1, "Energi dan usaha diukur dalam joule."],
+["Sumber energi terbarukan adalah ...", ["Batu bara", "Minyak bumi", "Matahari", "Gas alam"], 2, "Energi matahari tersedia secara alami dan dapat diperbarui."],
+["Yang termasuk energi tidak terbarukan adalah ...", ["Angin", "Air", "Panas bumi", "Batu bara"], 3, "Batu bara terbentuk sangat lama dan persediaannya terbatas."],
+["Panel surya mengubah energi ...", ["Kimia menjadi bunyi", "Cahaya menjadi listrik", "Listrik menjadi gerak", "Panas menjadi kimia"], 1, "Panel surya mengubah energi cahaya matahari menjadi listrik."],
+["Kipas angin mengubah energi listrik terutama menjadi energi ...", ["Gerak", "Kimia", "Nuklir", "Potensial"], 0, "Motor kipas mengubah energi listrik menjadi gerak baling-baling."],
+["Hukum kekekalan energi menyatakan bahwa energi ...", ["Dapat diciptakan kapan saja", "Dapat dimusnahkan seluruhnya", "Tidak diciptakan atau dimusnahkan, hanya berubah atau berpindah", "Selalu berkurang menjadi nol"], 2, "Energi kekal; bentuk atau tempatnya dapat berubah."],
+["Galaksi tempat tata surya berada adalah ...", ["Andromeda", "Bima Sakti", "Sombrero", "Triangulum"], 1, "Tata surya merupakan bagian dari Galaksi Bima Sakti."],
+["Bentuk galaksi yang memiliki lengan melingkar disebut ...", ["Elips", "Spiral", "Tak beraturan", "Persegi"], 1, "Galaksi spiral memiliki struktur lengan yang melingkar."],
+["Planet terdekat dari Matahari adalah ...", ["Venus", "Bumi", "Merkurius", "Mars"], 2, "Merkurius merupakan planet pertama dari Matahari."],
+["Planet terbesar dalam tata surya adalah ...", ["Saturnus", "Jupiter", "Neptunus", "Bumi"], 1, "Jupiter merupakan planet terbesar."],
+["Planet yang dikenal sebagai planet merah adalah ...", ["Mars", "Venus", "Uranus", "Merkurius"], 0, "Mars tampak kemerahan karena mineral besi teroksidasi di permukaannya."],
+["Gaya tarik-menarik antara benda yang memiliki massa disebut ...", ["Gesekan", "Gravitasi", "Apung", "Listrik"], 1, "Gravitasi bekerja antara benda-benda yang memiliki massa."],
+["Lapisan paling luar Bumi adalah ...", ["Inti dalam", "Inti luar", "Mantel", "Kerak"], 3, "Kerak merupakan lapisan terluar Bumi."],
+["Inti luar Bumi terutama berwujud ...", ["Padat", "Cair", "Gas", "Beku seperti es"], 1, "Inti luar Bumi berupa logam cair."],
+["Kutub magnet yang senama jika didekatkan akan ...", ["Tarik-menarik", "Tolak-menolak", "Melebur", "Tidak berinteraksi"], 1, "Kutub utara dengan utara atau selatan dengan selatan saling menolak."],
+["Alat penunjuk arah yang memanfaatkan medan magnet Bumi adalah ...", ["Termometer", "Kompas", "Barometer", "Neraca"], 1, "Jarum kompas mengikuti arah medan magnet Bumi."],
+["Rotasi Bumi adalah ...", ["Gerak Bumi mengelilingi Matahari", "Perputaran Bumi pada porosnya", "Gerak Bulan mengelilingi Bumi", "Gerak Matahari mengelilingi Bumi"], 1, "Rotasi merupakan perputaran Bumi pada sumbunya."],
+["Waktu satu kali rotasi Bumi kira-kira ...", ["12 jam", "24 jam", "30 hari", "365 hari"], 1, "Satu rotasi Bumi berlangsung sekitar 24 jam."],
+["Revolusi Bumi adalah gerak Bumi ...", ["Pada porosnya", "Mengelilingi Matahari", "Mengelilingi Bulan", "Menjauhi tata surya"], 1, "Revolusi adalah gerak orbit Bumi mengelilingi Matahari."],
+["Waktu satu kali revolusi Bumi kira-kira ...", ["24 jam", "30 hari", "365¼ hari", "7 hari"], 2, "Satu tahun tropis kira-kira 365¼ hari."],
+["Peristiwa siang dan malam terutama terjadi akibat ...", ["Revolusi Bumi", "Rotasi Bumi", "Gerak Bulan", "Perubahan galaksi"], 1, "Bagian Bumi yang menghadap Matahari mengalami siang, sedangkan sisi lainnya malam."]
+]
+};
+const answers={indo:{},pai:{},info:{},mtk:{},ipas:{},eng:{}};
+function openMod(id){['home','indo','pai','info','mtk','ipas','eng'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));scrollTo(0,0)}
+function home(){openMod('home')}
+function draw(id){let box=document.getElementById(id+'-quiz');box.innerHTML='';Q[id].forEach((q,i)=>{let d=document.createElement('div');d.className='question';d.id=id+'q'+i;d.innerHTML=`<h3>${i+1}. ${q[0]}</h3>`+q[1].map((a,j)=>`<label class="option" id="${id}o${i}_${j}"><input type="radio" name="${id}${i}" onchange="pick('${id}',${i},${j})"> <b>${'ABCDE'[j]}.</b> ${a}</label>`).join('')+`<div class="explain hidden" id="${id}e${i}"></div>`;box.appendChild(d)});progress(id)}
+function pick(id,i,j){answers[id][i]=j;progress(id)}
+function progress(id){document.getElementById(id+'-bar').style.width=Object.keys(answers[id]).length/Q[id].length*100+'%'}
+function grade(id){let score=0;Q[id].forEach((q,i)=>{let a=answers[id][i];if(a===q[2])score++;q[1].forEach((_,j)=>{let e=document.getElementById(`${id}o${i}_${j}`);e.classList.remove('correct','wrong');if(j===q[2])e.classList.add('correct');if(j===a&&a!==q[2])e.classList.add('wrong')});let ex=document.getElementById(id+'e'+i);ex.classList.remove('hidden');ex.textContent=(a===q[2]?'Benar. ':'Belum tepat. ')+q[3]});let n=Math.round(score/Q[id].length*100);document.getElementById(id+'-result').innerHTML=`<div class="result"><strong>Nilai: ${n}</strong><br>Benar ${score} dari ${Q[id].length} soal. Terjawab ${Object.keys(answers[id]).length} soal.${n>=90?' Hebat!':n>=75?' Bagus, terus belajar!':' Tetap semangat, baca kembali materinya dan coba lagi.'}</div>`;document.getElementById(id+'-result').scrollIntoView({behavior:'smooth',block:'center'})}
+function reset(id){answers[id]={};document.getElementById(id+'-result').innerHTML='';draw(id)}
+draw('indo');draw('pai');draw('ipas');draw('eng');
+</script></body></html>
